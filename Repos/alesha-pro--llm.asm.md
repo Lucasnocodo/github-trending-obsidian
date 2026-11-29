@@ -7,12 +7,12 @@ language: Assembly
 license: MIT
 description: "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies."
 homepage: ""
-stars: 2398
-stars_per_day: 799
-forks: 368
-open_issues: 27
+stars: 3230
+stars_per_day: 808
+forks: 498
+open_issues: 31
 created: 2026-11-25
-pushed_at: 2026-11-27
+pushed_at: 2026-11-29
 first_seen: 2026-11-28
 week: "2026-W48"
 month: "2026-11"
@@ -30,8 +30,8 @@ use_case: ""
 priority: high
 ring: assess
 discovered_via: "GitHub Trending"
-appearances: 1
-next_review: "2026-12-01"
+appearances: 2
+next_review: "2026-12-02"
 contributor_count: 1
 engagement: "medium"
 issue_close_rate: 4
@@ -42,7 +42,7 @@ last_release_days: -1
 release_cadence: "never"
 verdict: ""
 ring_history: "assess@2026-11-28"
-star_history: "2026-11-28:2398"
+star_history: "2026-11-28:2398,2026-11-29:3230"
 tags:
   - github
   - "category/other"
@@ -587,4 +587,5 @@ _按時間記錄，每次接觸時追加一段（最新在上）_
 
 ## 出現記錄
 
+- [[2026-11-29|2026-11-29]] — 再次上榜，3.2k stars
 - [[2026-11-28|2026-11-28]] — 首次收錄，2.4k stars

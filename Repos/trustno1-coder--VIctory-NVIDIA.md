@@ -7,12 +7,12 @@ language: Rust
 license: GPL-3.0
 description: "VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x1440 with DLSS, about 26-30 fps on an RTX 5070, DLSS frame generation 2x-6x, an F1 settings menu and F3 stats panel, open water without dark blocks. Built on many repos combined into one. No game files or NVIDIA files included."
 homepage: ""
-stars: 4545
-stars_per_day: 2273
-forks: 1619
-open_issues: 562
+stars: 7543
+stars_per_day: 2514
+forks: 2450
+open_issues: 1216
 created: 2026-11-25
-pushed_at: 2026-11-28
+pushed_at: 2026-11-29
 first_seen: 2026-11-28
 week: "2026-W48"
 month: "2026-11"
@@ -30,8 +30,8 @@ use_case: ""
 priority: high
 ring: assess
 discovered_via: "GitHub Trending"
-appearances: 1
-next_review: "2026-12-01"
+appearances: 2
+next_review: "2026-12-02"
 contributor_count: 5
 engagement: "high"
 issue_close_rate: 21
@@ -42,7 +42,7 @@ last_release_days: 0
 release_cadence: "weekly"
 verdict: ""
 ring_history: "assess@2026-11-28"
-star_history: "2026-11-28:4545"
+star_history: "2026-11-28:4545,2026-11-29:7543"
 tags:
   - github
   - "category/other"
@@ -640,4 +640,5 @@ _按時間記錄，每次接觸時追加一段（最新在上）_
 
 ## 出現記錄
 
+- [[2026-11-29|2026-11-29]] — 再次上榜，7.5k stars
 - [[2026-11-28|2026-11-28]] — 首次收錄，4.5k stars
