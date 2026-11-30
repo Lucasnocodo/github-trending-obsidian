@@ -5629,10 +5629,10 @@
   },
   "Marvisak/VIctory": {
     "first_seen": "2026-11-24",
-    "last_seen": "2026-11-29",
-    "times_seen": 6,
+    "last_seen": "2026-11-30",
+    "times_seen": 7,
     "stars_first": 7487,
-    "stars_last": 14221
+    "stars_last": 14488
   },
   "ivall/xcl": {
     "first_seen": "2026-11-24",
@@ -5671,10 +5671,10 @@
   },
   "fxceless/victory-fork": {
     "first_seen": "2026-11-25",
-    "last_seen": "2026-11-29",
-    "times_seen": 5,
+    "last_seen": "2026-11-30",
+    "times_seen": 6,
     "stars_first": 2501,
-    "stars_last": 3390
+    "stars_last": 3398
   },
   "ubiquitarianism/leonida": {
     "first_seen": "2026-11-25",
@@ -5692,45 +5692,45 @@
   },
   "trustno1-coder/VIctory-NVIDIA": {
     "first_seen": "2026-11-28",
-    "last_seen": "2026-11-29",
-    "times_seen": 2,
+    "last_seen": "2026-11-30",
+    "times_seen": 3,
     "stars_first": 4545,
-    "stars_last": 7543
+    "stars_last": 9998
   },
   "ProjectLeonida/mandy": {
     "first_seen": "2026-11-28",
-    "last_seen": "2026-11-29",
-    "times_seen": 2,
+    "last_seen": "2026-11-30",
+    "times_seen": 3,
     "stars_first": 3030,
-    "stars_last": 3360
+    "stars_last": 3622
   },
   "nexu-io/opengame": {
     "first_seen": "2026-11-28",
-    "last_seen": "2026-11-29",
-    "times_seen": 2,
+    "last_seen": "2026-11-30",
+    "times_seen": 3,
     "stars_first": 2525,
-    "stars_last": 3127
+    "stars_last": 3899
   },
   "alesha-pro/llm.asm": {
     "first_seen": "2026-11-28",
-    "last_seen": "2026-11-29",
-    "times_seen": 2,
+    "last_seen": "2026-11-30",
+    "times_seen": 3,
     "stars_first": 2398,
-    "stars_last": 3230
+    "stars_last": 3880
   },
   "Reukix/Reloc": {
     "first_seen": "2026-11-28",
-    "last_seen": "2026-11-29",
-    "times_seen": 2,
+    "last_seen": "2026-11-30",
+    "times_seen": 3,
     "stars_first": 1953,
-    "stars_last": 2873
+    "stars_last": 3745
   },
   "DeadInternetStudios/100x-engineer-skill": {
     "first_seen": "2026-11-29",
-    "last_seen": "2026-11-29",
-    "times_seen": 1,
+    "last_seen": "2026-11-30",
+    "times_seen": 2,
     "stars_first": 1956,
-    "stars_last": 1956
+    "stars_last": 2554
   },
   "crhywun/g1-acq": {
     "first_seen": "2026-11-29",
@@ -5738,5 +5738,19 @@
     "times_seen": 1,
     "stars_first": 1875,
     "stars_last": 1875
+  },
+  "gary23w/f-ck_data_brokers": {
+    "first_seen": "2026-11-30",
+    "last_seen": "2026-11-30",
+    "times_seen": 1,
+    "stars_first": 2613,
+    "stars_last": 2613
+  },
+  "Leaf82770/windows-mica-backdrop-customizer": {
+    "first_seen": "2026-11-30",
+    "last_seen": "2026-11-30",
+    "times_seen": 1,
+    "stars_first": 1900,
+    "stars_last": 1900
   }
 }
