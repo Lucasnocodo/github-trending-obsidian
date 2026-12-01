@@ -7,8 +7,8 @@ language: C#
 license: MIT
 description: "Free Windows 11 desktop app to customize Mica, Acrylic, and system backdrop effects for Win32 applications."
 homepage: ""
-stars: 1900
-stars_per_day: 950
+stars: 2132
+stars_per_day: 533
 forks: 1
 open_issues: 0
 created: 2026-11-27
@@ -30,8 +30,8 @@ use_case: ""
 priority: high
 ring: assess
 discovered_via: "GitHub Trending"
-appearances: 1
-next_review: "2026-12-03"
+appearances: 2
+next_review: "2026-12-04"
 contributor_count: 4
 engagement: "low"
 issue_close_rate: -1
@@ -42,7 +42,7 @@ last_release_days: 3
 release_cadence: "weekly"
 verdict: ""
 ring_history: "assess@2026-11-30"
-star_history: "2026-11-30:1900"
+star_history: "2026-11-30:1900,2026-12-01:2132"
 tags:
   - github
   - "category/other"
@@ -598,4 +598,5 @@ _按時間記錄，每次接觸時追加一段（最新在上）_
 
 ## 出現記錄
 
+- [[2026-12-01|2026-12-01]] — 再次上榜，2.1k stars
 - [[2026-11-30|2026-11-30]] — 首次收錄，1.9k stars

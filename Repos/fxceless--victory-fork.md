@@ -7,12 +7,12 @@ language: Rust
 license: GPL-3.0
 description: "Work-in-progress fork of VIctory: getting an Xbox Series title to render and run on a Windows PC. No game files."
 homepage: ""
-stars: 3398
-stars_per_day: 680
-forks: 1014
-open_issues: 1227
+stars: 3396
+stars_per_day: 566
+forks: 1003
+open_issues: 1225
 created: 2026-11-24
-pushed_at: 2026-11-28
+pushed_at: 2026-12-01
 first_seen: 2026-11-25
 week: "2026-W48"
 month: "2026-11"
@@ -30,8 +30,8 @@ use_case: ""
 priority: high
 ring: assess
 discovered_via: "GitHub Trending"
-appearances: 6
-next_review: "2026-12-03"
+appearances: 7
+next_review: "2026-12-04"
 contributor_count: 5
 engagement: "medium"
 issue_close_rate: 1
@@ -42,7 +42,7 @@ last_release_days: -1
 release_cadence: "never"
 verdict: ""
 ring_history: "assess@2026-11-25"
-star_history: "2026-11-25:2501,2026-11-26:3166,2026-11-27:3312,2026-11-28:3369,2026-11-29:3390,2026-11-30:3398"
+star_history: "2026-11-25:2501,2026-11-26:3166,2026-11-27:3312,2026-11-28:3369,2026-11-29:3390,2026-11-30:3398,2026-12-01:3396"
 tags:
   - github
   - "category/other"
@@ -593,6 +593,7 @@ _按時間記錄，每次接觸時追加一段（最新在上）_
 
 ## 出現記錄
 
+- [[2026-12-01|2026-12-01]] — 再次上榜，3.4k stars
 - [[2026-11-30|2026-11-30]] — 再次上榜，3.4k stars
 - [[2026-11-29|2026-11-29]] — 再次上榜，3.4k stars
 - [[2026-11-28|2026-11-28]] — 再次上榜，3.4k stars

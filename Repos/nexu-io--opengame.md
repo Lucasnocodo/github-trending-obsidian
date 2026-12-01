@@ -7,12 +7,12 @@ language: TypeScript
 license: Apache-2.0
 description: "The Super Game Agent — the Unity & Unreal for AI agents, with 100+ viral games to remix. Turn 20+ coding agents (Claude Code, Codex, DeepSeek, etc.) into a full-stack AI game studio. Build and publish 3D & mini-games to WeChat, Douyin, TikTok, Telegram, itch.io, and more."
 homepage: ""
-stars: 3899
-stars_per_day: 975
-forks: 592
-open_issues: 85
+stars: 4468
+stars_per_day: 745
+forks: 687
+open_issues: 104
 created: 2026-11-25
-pushed_at: 2026-11-30
+pushed_at: 2026-12-01
 first_seen: 2026-11-28
 week: "2026-W48"
 month: "2026-11"
@@ -30,8 +30,8 @@ use_case: ""
 priority: high
 ring: assess
 discovered_via: "GitHub Trending"
-appearances: 3
-next_review: "2026-12-03"
+appearances: 4
+next_review: "2026-12-04"
 contributor_count: 5
 engagement: "medium"
 issue_close_rate: 0
@@ -42,7 +42,7 @@ last_release_days: -1
 release_cadence: "never"
 verdict: ""
 ring_history: "assess@2026-11-28"
-star_history: "2026-11-28:2525,2026-11-29:3127,2026-11-30:3899"
+star_history: "2026-11-28:2525,2026-11-29:3127,2026-11-30:3899,2026-12-01:4468"
 tags:
   - github
   - "category/other"
@@ -620,6 +620,7 @@ _按時間記錄，每次接觸時追加一段（最新在上）_
 
 ## 出現記錄
 
+- [[2026-12-01|2026-12-01]] — 再次上榜，4.5k stars
 - [[2026-11-30|2026-11-30]] — 再次上榜，3.9k stars
 - [[2026-11-29|2026-11-29]] — 再次上榜，3.1k stars
 - [[2026-11-28|2026-11-28]] — 首次收錄，2.5k stars

@@ -7,12 +7,12 @@ language: Python
 license: MIT
 description: "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf."
 homepage: "https://agent.garrettstimpson.ca/remove"
-stars: 2613
-stars_per_day: 871
-forks: 283
-open_issues: 17
+stars: 3490
+stars_per_day: 873
+forks: 351
+open_issues: 18
 created: 2026-11-26
-pushed_at: 2026-11-29
+pushed_at: 2026-12-01
 first_seen: 2026-11-30
 week: "2026-W49"
 month: "2026-11"
@@ -30,8 +30,8 @@ use_case: ""
 priority: high
 ring: assess
 discovered_via: "GitHub Trending"
-appearances: 1
-next_review: "2026-12-03"
+appearances: 2
+next_review: "2026-12-04"
 contributor_count: 5
 engagement: "medium"
 issue_close_rate: 19
@@ -42,7 +42,7 @@ last_release_days: -1
 release_cadence: "never"
 verdict: ""
 ring_history: "assess@2026-11-30"
-star_history: "2026-11-30:2613"
+star_history: "2026-11-30:2613,2026-12-01:3490"
 tags:
   - github
   - "category/other"
@@ -622,4 +622,5 @@ _按時間記錄，每次接觸時追加一段（最新在上）_
 
 ## 出現記錄
 
+- [[2026-12-01|2026-12-01]] — 再次上榜，3.5k stars
 - [[2026-11-30|2026-11-30]] — 首次收錄，2.6k stars
