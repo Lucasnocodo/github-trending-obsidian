@@ -7,12 +7,12 @@ language: Rust
 license: GPL-3.0
 description: "Xbox Series compatibility-layer fork tuned for NVIDIA RTX: DLSS Super Resolution and Frame Generation, native 1440p on the Series X profile, fewer stalls. Bring your own copy of the title."
 homepage: ""
-stars: 2496
-stars_per_day: 624
-forks: 362
-open_issues: 244
+stars: 3238
+stars_per_day: 540
+forks: 486
+open_issues: 322
 created: 2026-11-26
-pushed_at: 2026-12-01
+pushed_at: 2026-12-02
 first_seen: 2026-12-01
 week: "2026-W49"
 month: "2026-12"
@@ -30,8 +30,8 @@ use_case: ""
 priority: high
 ring: assess
 discovered_via: "GitHub Trending"
-appearances: 1
-next_review: "2026-12-04"
+appearances: 2
+next_review: "2026-12-05"
 contributor_count: 5
 engagement: "medium"
 issue_close_rate: 10
@@ -42,7 +42,7 @@ last_release_days: 1
 release_cadence: "weekly"
 verdict: ""
 ring_history: "assess@2026-12-01"
-star_history: "2026-12-01:2496"
+star_history: "2026-12-01:2496,2026-12-02:3238"
 tags:
   - github
   - "category/other"
@@ -623,4 +623,5 @@ _按時間記錄，每次接觸時追加一段（最新在上）_
 
 ## 出現記錄
 
+- [[2026-12-02|2026-12-02]] — 再次上榜，3.2k stars
 - [[2026-12-01|2026-12-01]] — 首次收錄，2.5k stars

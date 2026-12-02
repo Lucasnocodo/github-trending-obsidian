@@ -5706,24 +5706,24 @@
   },
   "nexu-io/opengame": {
     "first_seen": "2026-11-28",
-    "last_seen": "2026-12-01",
-    "times_seen": 4,
+    "last_seen": "2026-12-02",
+    "times_seen": 5,
     "stars_first": 2525,
-    "stars_last": 4468
+    "stars_last": 4911
   },
   "alesha-pro/llm.asm": {
     "first_seen": "2026-11-28",
-    "last_seen": "2026-12-01",
-    "times_seen": 4,
+    "last_seen": "2026-12-02",
+    "times_seen": 5,
     "stars_first": 2398,
-    "stars_last": 4499
+    "stars_last": 4919
   },
   "Reukix/Reloc": {
     "first_seen": "2026-11-28",
-    "last_seen": "2026-12-01",
-    "times_seen": 4,
+    "last_seen": "2026-12-02",
+    "times_seen": 5,
     "stars_first": 1953,
-    "stars_last": 4447
+    "stars_last": 4622
   },
   "DeadInternetStudios/100x-engineer-skill": {
     "first_seen": "2026-11-29",
@@ -5741,10 +5741,10 @@
   },
   "gary23w/f-ck_data_brokers": {
     "first_seen": "2026-11-30",
-    "last_seen": "2026-12-01",
-    "times_seen": 2,
+    "last_seen": "2026-12-02",
+    "times_seen": 3,
     "stars_first": 2613,
-    "stars_last": 3490
+    "stars_last": 4059
   },
   "Leaf82770/windows-mica-backdrop-customizer": {
     "first_seen": "2026-11-30",
@@ -5755,17 +5755,17 @@
   },
   "QuixiAI/nvdriver": {
     "first_seen": "2026-12-01",
-    "last_seen": "2026-12-01",
-    "times_seen": 1,
+    "last_seen": "2026-12-02",
+    "times_seen": 2,
     "stars_first": 3253,
-    "stars_last": 3253
+    "stars_last": 5574
   },
   "readmet3xt-lab/foxhound": {
     "first_seen": "2026-12-01",
-    "last_seen": "2026-12-01",
-    "times_seen": 1,
+    "last_seen": "2026-12-02",
+    "times_seen": 2,
     "stars_first": 2496,
-    "stars_last": 2496
+    "stars_last": 3238
   },
   "quartzdev666/windows-pdf-editor": {
     "first_seen": "2026-12-01",
@@ -5773,5 +5773,33 @@
     "times_seen": 1,
     "stars_first": 2112,
     "stars_last": 2112
+  },
+  "baidu/Unlimited-SVG": {
+    "first_seen": "2026-12-02",
+    "last_seen": "2026-12-02",
+    "times_seen": 1,
+    "stars_first": 2006,
+    "stars_last": 2006
+  },
+  "sol1560/Captae": {
+    "first_seen": "2026-12-02",
+    "last_seen": "2026-12-02",
+    "times_seen": 1,
+    "stars_first": 1769,
+    "stars_last": 1769
+  },
+  "Nwflower/Reims-Go": {
+    "first_seen": "2026-12-02",
+    "last_seen": "2026-12-02",
+    "times_seen": 1,
+    "stars_first": 1756,
+    "stars_last": 1756
+  },
+  "beautifulrem/tdl-next": {
+    "first_seen": "2026-12-02",
+    "last_seen": "2026-12-02",
+    "times_seen": 1,
+    "stars_first": 1750,
+    "stars_last": 1750
   }
 }
