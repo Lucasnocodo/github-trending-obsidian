@@ -5755,10 +5755,10 @@
   },
   "QuixiAI/nvdriver": {
     "first_seen": "2026-12-01",
-    "last_seen": "2026-12-02",
-    "times_seen": 2,
+    "last_seen": "2026-12-04",
+    "times_seen": 3,
     "stars_first": 3253,
-    "stars_last": 5574
+    "stars_last": 6338
   },
   "readmet3xt-lab/foxhound": {
     "first_seen": "2026-12-01",
@@ -5790,10 +5790,10 @@
   },
   "Nwflower/Reims-Go": {
     "first_seen": "2026-12-02",
-    "last_seen": "2026-12-02",
-    "times_seen": 1,
+    "last_seen": "2026-12-04",
+    "times_seen": 2,
     "stars_first": 1756,
-    "stars_last": 1756
+    "stars_last": 2036
   },
   "beautifulrem/tdl-next": {
     "first_seen": "2026-12-02",
@@ -5801,5 +5801,61 @@
     "times_seen": 1,
     "stars_first": 1750,
     "stars_last": 1750
+  },
+  "wrong-nebula/forma": {
+    "first_seen": "2026-12-04",
+    "last_seen": "2026-12-04",
+    "times_seen": 1,
+    "stars_first": 5214,
+    "stars_last": 5214
+  },
+  "mxhm11cr/WSM": {
+    "first_seen": "2026-12-04",
+    "last_seen": "2026-12-04",
+    "times_seen": 1,
+    "stars_first": 2231,
+    "stars_last": 2231
+  },
+  "lobomfz/VIctory-xmem": {
+    "first_seen": "2026-12-04",
+    "last_seen": "2026-12-04",
+    "times_seen": 1,
+    "stars_first": 1870,
+    "stars_last": 1870
+  },
+  "Wangdev0/ebti": {
+    "first_seen": "2026-12-04",
+    "last_seen": "2026-12-04",
+    "times_seen": 1,
+    "stars_first": 1160,
+    "stars_last": 1160
+  },
+  "gokayfem/glsl-studies": {
+    "first_seen": "2026-12-04",
+    "last_seen": "2026-12-04",
+    "times_seen": 1,
+    "stars_first": 1157,
+    "stars_last": 1157
+  },
+  "ZiZc3/VI-Patch": {
+    "first_seen": "2026-12-04",
+    "last_seen": "2026-12-04",
+    "times_seen": 1,
+    "stars_first": 1153,
+    "stars_last": 1153
+  },
+  "paipiange/uncensored-nsfw-ai-zh": {
+    "first_seen": "2026-12-04",
+    "last_seen": "2026-12-04",
+    "times_seen": 1,
+    "stars_first": 1103,
+    "stars_last": 1103
+  },
+  "eikkapine/jaxe": {
+    "first_seen": "2026-12-04",
+    "last_seen": "2026-12-04",
+    "times_seen": 1,
+    "stars_first": 1102,
+    "stars_last": 1102
   }
 }
