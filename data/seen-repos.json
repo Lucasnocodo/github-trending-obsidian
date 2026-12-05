@@ -5790,10 +5790,10 @@
   },
   "Nwflower/Reims-Go": {
     "first_seen": "2026-12-02",
-    "last_seen": "2026-12-04",
-    "times_seen": 2,
+    "last_seen": "2026-12-05",
+    "times_seen": 3,
     "stars_first": 1756,
-    "stars_last": 2036
+    "stars_last": 2400
   },
   "beautifulrem/tdl-next": {
     "first_seen": "2026-12-02",
@@ -5804,31 +5804,31 @@
   },
   "wrong-nebula/forma": {
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-04",
-    "times_seen": 1,
+    "last_seen": "2026-12-05",
+    "times_seen": 2,
     "stars_first": 5214,
-    "stars_last": 5214
+    "stars_last": 8269
   },
   "mxhm11cr/WSM": {
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-04",
-    "times_seen": 1,
+    "last_seen": "2026-12-05",
+    "times_seen": 2,
     "stars_first": 2231,
-    "stars_last": 2231
+    "stars_last": 3412
   },
   "lobomfz/VIctory-xmem": {
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-04",
-    "times_seen": 1,
+    "last_seen": "2026-12-05",
+    "times_seen": 2,
     "stars_first": 1870,
-    "stars_last": 1870
+    "stars_last": 2147
   },
   "Wangdev0/ebti": {
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-04",
-    "times_seen": 1,
+    "last_seen": "2026-12-05",
+    "times_seen": 2,
     "stars_first": 1160,
-    "stars_last": 1160
+    "stars_last": 1163
   },
   "gokayfem/glsl-studies": {
     "first_seen": "2026-12-04",
@@ -5846,10 +5846,10 @@
   },
   "paipiange/uncensored-nsfw-ai-zh": {
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-04",
-    "times_seen": 1,
+    "last_seen": "2026-12-05",
+    "times_seen": 2,
     "stars_first": 1103,
-    "stars_last": 1103
+    "stars_last": 1236
   },
   "eikkapine/jaxe": {
     "first_seen": "2026-12-04",
@@ -5857,5 +5857,33 @@
     "times_seen": 1,
     "stars_first": 1102,
     "stars_last": 1102
+  },
+  "luka0x12/Lyra": {
+    "first_seen": "2026-12-05",
+    "last_seen": "2026-12-05",
+    "times_seen": 1,
+    "stars_first": 1514,
+    "stars_last": 1514
+  },
+  "EchoStretch/kstuff-ng": {
+    "first_seen": "2026-12-05",
+    "last_seen": "2026-12-05",
+    "times_seen": 1,
+    "stars_first": 1129,
+    "stars_last": 1129
+  },
+  "DEEIX-AI/cpui": {
+    "first_seen": "2026-12-05",
+    "last_seen": "2026-12-05",
+    "times_seen": 1,
+    "stars_first": 1103,
+    "stars_last": 1103
+  },
+  "Futureppo/fuck_baidunetdisk": {
+    "first_seen": "2026-12-05",
+    "last_seen": "2026-12-05",
+    "times_seen": 1,
+    "stars_first": 998,
+    "stars_last": 998
   }
 }

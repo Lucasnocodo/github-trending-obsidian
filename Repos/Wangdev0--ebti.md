@@ -7,8 +7,8 @@ language: TypeScript
 license: MIT
 description: "Open-source market event engine. Solana, Robinhood Chain, and file imports become one record: who, action, asset, time, and a proof you can recompute."
 homepage: ""
-stars: 1160
-stars_per_day: 387
+stars: 1163
+stars_per_day: 291
 forks: 132
 open_issues: 7
 created: 2026-11-30
@@ -30,8 +30,8 @@ use_case: ""
 priority: high
 ring: assess
 discovered_via: "GitHub Trending"
-appearances: 1
-next_review: "2026-12-07"
+appearances: 2
+next_review: "2026-12-08"
 contributor_count: 1
 engagement: "medium"
 issue_close_rate: 0
@@ -42,7 +42,7 @@ last_release_days: 3
 release_cadence: "weekly"
 verdict: ""
 ring_history: "assess@2026-12-04"
-star_history: "2026-12-04:1160"
+star_history: "2026-12-04:1160,2026-12-05:1163"
 tags:
   - github
   - "category/other"
@@ -591,4 +591,5 @@ _按時間記錄，每次接觸時追加一段（最新在上）_
 
 ## 出現記錄
 
+- [[2026-12-05|2026-12-05]] — 再次上榜，1.2k stars
 - [[2026-12-04|2026-12-04]] — 首次收錄，1.2k stars

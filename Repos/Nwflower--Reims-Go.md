@@ -7,12 +7,12 @@ language: Go
 license: Apache-2.0
 description: "Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机"
 homepage: "reims.dev"
-stars: 2036
-stars_per_day: 407
-forks: 185
-open_issues: 49
+stars: 2400
+stars_per_day: 400
+forks: 210
+open_issues: 42
 created: 2026-11-28
-pushed_at: 2026-12-03
+pushed_at: 2026-12-05
 first_seen: 2026-12-02
 week: "2026-W49"
 month: "2026-12"
@@ -30,8 +30,8 @@ use_case: ""
 priority: high
 ring: assess
 discovered_via: "GitHub Trending"
-appearances: 2
-next_review: "2026-12-07"
+appearances: 3
+next_review: "2026-12-08"
 contributor_count: 5
 engagement: "low"
 issue_close_rate: 49
@@ -42,7 +42,7 @@ last_release_days: 0
 release_cadence: "weekly"
 verdict: ""
 ring_history: "assess@2026-12-02"
-star_history: "2026-12-02:1756,2026-12-04:2036"
+star_history: "2026-12-02:1756,2026-12-04:2036,2026-12-05:2400"
 tags:
   - github
   - "category/other"
@@ -651,5 +651,6 @@ _按時間記錄，每次接觸時追加一段（最新在上）_
 
 ## 出現記錄
 
+- [[2026-12-05|2026-12-05]] — 再次上榜，2.4k stars
 - [[2026-12-04|2026-12-04]] — 再次上榜，2.0k stars
 - [[2026-12-02|2026-12-02]] — 首次收錄，1.8k stars
