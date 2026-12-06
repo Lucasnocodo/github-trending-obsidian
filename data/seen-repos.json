@@ -5804,17 +5804,17 @@
   },
   "wrong-nebula/forma": {
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-05",
-    "times_seen": 2,
+    "last_seen": "2026-12-06",
+    "times_seen": 3,
     "stars_first": 5214,
-    "stars_last": 8269
+    "stars_last": 10373
   },
   "mxhm11cr/WSM": {
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-05",
-    "times_seen": 2,
+    "last_seen": "2026-12-06",
+    "times_seen": 3,
     "stars_first": 2231,
-    "stars_last": 3412
+    "stars_last": 3914
   },
   "lobomfz/VIctory-xmem": {
     "first_seen": "2026-12-04",
@@ -5846,10 +5846,10 @@
   },
   "paipiange/uncensored-nsfw-ai-zh": {
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-05",
-    "times_seen": 2,
+    "last_seen": "2026-12-06",
+    "times_seen": 3,
     "stars_first": 1103,
-    "stars_last": 1236
+    "stars_last": 1272
   },
   "eikkapine/jaxe": {
     "first_seen": "2026-12-04",
@@ -5860,17 +5860,17 @@
   },
   "luka0x12/Lyra": {
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-05",
-    "times_seen": 1,
+    "last_seen": "2026-12-06",
+    "times_seen": 2,
     "stars_first": 1514,
-    "stars_last": 1514
+    "stars_last": 1664
   },
   "EchoStretch/kstuff-ng": {
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-05",
-    "times_seen": 1,
+    "last_seen": "2026-12-06",
+    "times_seen": 2,
     "stars_first": 1129,
-    "stars_last": 1129
+    "stars_last": 1188
   },
   "DEEIX-AI/cpui": {
     "first_seen": "2026-12-05",
@@ -5881,9 +5881,37 @@
   },
   "Futureppo/fuck_baidunetdisk": {
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-05",
-    "times_seen": 1,
+    "last_seen": "2026-12-06",
+    "times_seen": 2,
     "stars_first": 998,
-    "stars_last": 998
+    "stars_last": 1212
+  },
+  "gamingwithhomie/larp": {
+    "first_seen": "2026-12-06",
+    "last_seen": "2026-12-06",
+    "times_seen": 1,
+    "stars_first": 3264,
+    "stars_last": 3264
+  },
+  "openai/mcpfs": {
+    "first_seen": "2026-12-06",
+    "last_seen": "2026-12-06",
+    "times_seen": 1,
+    "stars_first": 2042,
+    "stars_last": 2042
+  },
+  "rinbayconra1977/mit-institute-free-ai-api": {
+    "first_seen": "2026-12-06",
+    "last_seen": "2026-12-06",
+    "times_seen": 1,
+    "stars_first": 1232,
+    "stars_last": 1232
+  },
+  "okimesem1983/blender-ai-mcp-addon": {
+    "first_seen": "2026-12-06",
+    "last_seen": "2026-12-06",
+    "times_seen": 1,
+    "stars_first": 1214,
+    "stars_last": 1214
   }
 }

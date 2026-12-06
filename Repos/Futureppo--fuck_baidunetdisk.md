@@ -7,9 +7,9 @@ language: Go
 license: NOASSERTION
 description: "去你妈的限速，百度网盘不限速下载！"
 homepage: ""
-stars: 998
-stars_per_day: 250
-forks: 273
+stars: 1212
+stars_per_day: 242
+forks: 319
 open_issues: 1
 created: 2026-11-30
 pushed_at: 2026-12-05
@@ -30,8 +30,8 @@ use_case: ""
 priority: high
 ring: assess
 discovered_via: "GitHub Trending"
-appearances: 1
-next_review: "2026-12-08"
+appearances: 2
+next_review: "2026-12-09"
 contributor_count: 1
 engagement: "medium"
 issue_close_rate: 80
@@ -42,7 +42,7 @@ last_release_days: 0
 release_cadence: "weekly"
 verdict: ""
 ring_history: "assess@2026-12-05"
-star_history: "2026-12-05:998"
+star_history: "2026-12-05:998,2026-12-06:1212"
 tags:
   - github
   - "category/other"
@@ -599,4 +599,5 @@ _按時間記錄，每次接觸時追加一段（最新在上）_
 
 ## 出現記錄
 
+- [[2026-12-06|2026-12-06]] — 再次上榜，1.2k stars
 - [[2026-12-05|2026-12-05]] — 首次收錄，998 stars

@@ -7,10 +7,10 @@ language: C
 license: GPL-3.0
 description: ""
 homepage: ""
-stars: 1129
-stars_per_day: 226
-forks: 43
-open_issues: 12
+stars: 1188
+stars_per_day: 198
+forks: 44
+open_issues: 4
 created: 2026-11-30
 pushed_at: 2026-12-04
 first_seen: 2026-12-05
@@ -30,8 +30,8 @@ use_case: ""
 priority: high
 ring: assess
 discovered_via: "GitHub Trending"
-appearances: 1
-next_review: "2026-12-08"
+appearances: 2
+next_review: "2026-12-13"
 contributor_count: 3
 engagement: "low"
 issue_close_rate: 60
@@ -42,7 +42,7 @@ last_release_days: 1
 release_cadence: "weekly"
 verdict: ""
 ring_history: "assess@2026-12-05"
-star_history: "2026-12-05:1129"
+star_history: "2026-12-05:1129,2026-12-06:1188"
 tags:
   - github
   - "category/other"
@@ -478,4 +478,5 @@ _按時間記錄，每次接觸時追加一段（最新在上）_
 
 ## 出現記錄
 
+- [[2026-12-06|2026-12-06]] — 再次上榜，1.2k stars
 - [[2026-12-05|2026-12-05]] — 首次收錄，1.1k stars
