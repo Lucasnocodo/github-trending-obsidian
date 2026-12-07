@@ -5804,17 +5804,17 @@
   },
   "wrong-nebula/forma": {
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-06",
-    "times_seen": 3,
+    "last_seen": "2026-12-07",
+    "times_seen": 4,
     "stars_first": 5214,
-    "stars_last": 10373
+    "stars_last": 11870
   },
   "mxhm11cr/WSM": {
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-06",
-    "times_seen": 3,
+    "last_seen": "2026-12-07",
+    "times_seen": 4,
     "stars_first": 2231,
-    "stars_last": 3914
+    "stars_last": 4689
   },
   "lobomfz/VIctory-xmem": {
     "first_seen": "2026-12-04",
@@ -5846,10 +5846,10 @@
   },
   "paipiange/uncensored-nsfw-ai-zh": {
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-06",
-    "times_seen": 3,
+    "last_seen": "2026-12-07",
+    "times_seen": 4,
     "stars_first": 1103,
-    "stars_last": 1272
+    "stars_last": 1318
   },
   "eikkapine/jaxe": {
     "first_seen": "2026-12-04",
@@ -5860,10 +5860,10 @@
   },
   "luka0x12/Lyra": {
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-06",
-    "times_seen": 2,
+    "last_seen": "2026-12-07",
+    "times_seen": 3,
     "stars_first": 1514,
-    "stars_last": 1664
+    "stars_last": 1756
   },
   "EchoStretch/kstuff-ng": {
     "first_seen": "2026-12-05",
@@ -5881,10 +5881,10 @@
   },
   "Futureppo/fuck_baidunetdisk": {
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-06",
-    "times_seen": 2,
+    "last_seen": "2026-12-07",
+    "times_seen": 3,
     "stars_first": 998,
-    "stars_last": 1212
+    "stars_last": 1334
   },
   "gamingwithhomie/larp": {
     "first_seen": "2026-12-06",
@@ -5895,10 +5895,10 @@
   },
   "openai/mcpfs": {
     "first_seen": "2026-12-06",
-    "last_seen": "2026-12-06",
-    "times_seen": 1,
+    "last_seen": "2026-12-07",
+    "times_seen": 2,
     "stars_first": 2042,
-    "stars_last": 2042
+    "stars_last": 2749
   },
   "rinbayconra1977/mit-institute-free-ai-api": {
     "first_seen": "2026-12-06",
@@ -5909,9 +5909,30 @@
   },
   "okimesem1983/blender-ai-mcp-addon": {
     "first_seen": "2026-12-06",
-    "last_seen": "2026-12-06",
-    "times_seen": 1,
+    "last_seen": "2026-12-07",
+    "times_seen": 2,
     "stars_first": 1214,
-    "stars_last": 1214
+    "stars_last": 1581
+  },
+  "larpcity/larp": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "times_seen": 1,
+    "stars_first": 7138,
+    "stars_last": 7138
+  },
+  "ibelick/skills": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "times_seen": 1,
+    "stars_first": 2113,
+    "stars_last": 2113
+  },
+  "HKUDS/Game-Anything": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "times_seen": 1,
+    "stars_first": 1365,
+    "stars_last": 1365
   }
 }

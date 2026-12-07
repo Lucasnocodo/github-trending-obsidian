@@ -7,9 +7,9 @@ language: HTML
 license: MIT
 description: "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）"
 homepage: "https://paipiange.github.io/uncensored-nsfw-ai-zh/"
-stars: 1272
-stars_per_day: 318
-forks: 262
+stars: 1318
+stars_per_day: 264
+forks: 268
 open_issues: 0
 created: 2026-12-01
 pushed_at: 2026-12-06
@@ -30,8 +30,8 @@ use_case: ""
 priority: high
 ring: assess
 discovered_via: "GitHub Trending"
-appearances: 3
-next_review: "2026-12-09"
+appearances: 4
+next_review: "2026-12-10"
 contributor_count: 0
 engagement: "medium"
 issue_close_rate: -1
@@ -42,7 +42,7 @@ last_release_days: -1
 release_cadence: "never"
 verdict: ""
 ring_history: "assess@2026-12-04"
-star_history: "2026-12-04:1103,2026-12-05:1236,2026-12-06:1272"
+star_history: "2026-12-04:1103,2026-12-05:1236,2026-12-06:1272,2026-12-07:1318"
 tags:
   - github
   - "category/other"
@@ -547,6 +547,7 @@ _按時間記錄，每次接觸時追加一段（最新在上）_
 
 ## 出現記錄
 
+- [[2026-12-07|2026-12-07]] — 再次上榜，1.3k stars
 - [[2026-12-06|2026-12-06]] — 再次上榜，1.3k stars
 - [[2026-12-05|2026-12-05]] — 再次上榜，1.2k stars
 - [[2026-12-04|2026-12-04]] — 首次收錄，1.1k stars

@@ -7,10 +7,10 @@ language: N/A
 license: MIT
 description: "AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode. Blender AI addon, copilot for 3D, bpy Python scripting, MCP integration."
 homepage: ""
-stars: 1214
-stars_per_day: 1214
-forks: 3
-open_issues: 30
+stars: 1581
+stars_per_day: 791
+forks: 5
+open_issues: 40
 created: 2026-12-04
 pushed_at: 2026-12-04
 first_seen: 2026-12-06
@@ -30,8 +30,8 @@ use_case: ""
 priority: high
 ring: assess
 discovered_via: "GitHub Trending"
-appearances: 1
-next_review: "2026-12-09"
+appearances: 2
+next_review: "2026-12-10"
 contributor_count: 1
 engagement: "low"
 issue_close_rate: 0
@@ -42,7 +42,7 @@ last_release_days: 2
 release_cadence: "weekly"
 verdict: ""
 ring_history: "assess@2026-12-06"
-star_history: "2026-12-06:1214"
+star_history: "2026-12-06:1214,2026-12-07:1581"
 tags:
   - github
   - "category/other"
@@ -581,4 +581,5 @@ _按時間記錄，每次接觸時追加一段（最新在上）_
 
 ## 出現記錄
 
+- [[2026-12-07|2026-12-07]] — 再次上榜，1.6k stars
 - [[2026-12-06|2026-12-06]] — 首次收錄，1.2k stars

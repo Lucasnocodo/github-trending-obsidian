@@ -7,12 +7,12 @@ language: C++
 license: N/A
 description: "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows."
 homepage: ""
-stars: 3914
-stars_per_day: 1305
-forks: 247
+stars: 4689
+stars_per_day: 938
+forks: 297
 open_issues: 40
 created: 2026-12-02
-pushed_at: 2026-12-05
+pushed_at: 2026-12-06
 first_seen: 2026-12-04
 week: "2026-W49"
 month: "2026-12"
@@ -30,8 +30,8 @@ use_case: ""
 priority: high
 ring: assess
 discovered_via: "GitHub Trending"
-appearances: 3
-next_review: "2026-12-09"
+appearances: 4
+next_review: "2026-12-10"
 contributor_count: 2
 engagement: "low"
 issue_close_rate: 74
@@ -42,7 +42,7 @@ last_release_days: 1
 release_cadence: "weekly"
 verdict: ""
 ring_history: "assess@2026-12-04"
-star_history: "2026-12-04:2231,2026-12-05:3412,2026-12-06:3914"
+star_history: "2026-12-04:2231,2026-12-05:3412,2026-12-06:3914,2026-12-07:4689"
 tags:
   - github
   - "category/other"
@@ -605,6 +605,7 @@ _按時間記錄，每次接觸時追加一段（最新在上）_
 
 ## 出現記錄
 
+- [[2026-12-07|2026-12-07]] — 再次上榜，4.7k stars
 - [[2026-12-06|2026-12-06]] — 再次上榜，3.9k stars
 - [[2026-12-05|2026-12-05]] — 再次上榜，3.4k stars
 - [[2026-12-04|2026-12-04]] — 首次收錄，2.2k stars
