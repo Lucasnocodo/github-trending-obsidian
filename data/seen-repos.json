@@ -5811,10 +5811,10 @@
   },
   "mxhm11cr/WSM": {
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-07",
-    "times_seen": 4,
+    "last_seen": "2026-12-08",
+    "times_seen": 5,
     "stars_first": 2231,
-    "stars_last": 4689
+    "stars_last": 5450
   },
   "lobomfz/VIctory-xmem": {
     "first_seen": "2026-12-04",
@@ -5846,10 +5846,10 @@
   },
   "paipiange/uncensored-nsfw-ai-zh": {
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-07",
-    "times_seen": 4,
+    "last_seen": "2026-12-08",
+    "times_seen": 5,
     "stars_first": 1103,
-    "stars_last": 1318
+    "stars_last": 1395
   },
   "eikkapine/jaxe": {
     "first_seen": "2026-12-04",
@@ -5860,10 +5860,10 @@
   },
   "luka0x12/Lyra": {
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-07",
-    "times_seen": 3,
+    "last_seen": "2026-12-08",
+    "times_seen": 4,
     "stars_first": 1514,
-    "stars_last": 1756
+    "stars_last": 1850
   },
   "EchoStretch/kstuff-ng": {
     "first_seen": "2026-12-05",
@@ -5895,10 +5895,10 @@
   },
   "openai/mcpfs": {
     "first_seen": "2026-12-06",
-    "last_seen": "2026-12-07",
-    "times_seen": 2,
+    "last_seen": "2026-12-08",
+    "times_seen": 3,
     "stars_first": 2042,
-    "stars_last": 2749
+    "stars_last": 3092
   },
   "rinbayconra1977/mit-institute-free-ai-api": {
     "first_seen": "2026-12-06",
@@ -5916,10 +5916,10 @@
   },
   "larpcity/larp": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-07",
-    "times_seen": 1,
+    "last_seen": "2026-12-08",
+    "times_seen": 2,
     "stars_first": 7138,
-    "stars_last": 7138
+    "stars_last": 10537
   },
   "ibelick/skills": {
     "first_seen": "2026-12-07",
@@ -5930,9 +5930,37 @@
   },
   "HKUDS/Game-Anything": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-07",
-    "times_seen": 1,
+    "last_seen": "2026-12-08",
+    "times_seen": 2,
     "stars_first": 1365,
-    "stars_last": 1365
+    "stars_last": 3171
+  },
+  "wrong-nebula/sculta": {
+    "first_seen": "2026-12-08",
+    "last_seen": "2026-12-08",
+    "times_seen": 1,
+    "stars_first": 13375,
+    "stars_last": 13375
+  },
+  "MiniMax-AI/MFlashKV": {
+    "first_seen": "2026-12-08",
+    "last_seen": "2026-12-08",
+    "times_seen": 1,
+    "stars_first": 2107,
+    "stars_last": 2107
+  },
+  "xikhar/pixelcore": {
+    "first_seen": "2026-12-08",
+    "last_seen": "2026-12-08",
+    "times_seen": 1,
+    "stars_first": 1732,
+    "stars_last": 1732
+  },
+  "google-deepmind/formal-papers": {
+    "first_seen": "2026-12-08",
+    "last_seen": "2026-12-08",
+    "times_seen": 1,
+    "stars_first": 1355,
+    "stars_last": 1355
   }
 }

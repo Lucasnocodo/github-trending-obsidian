@@ -7,12 +7,12 @@ language: HLSL
 license: GPL-3.0
 description: "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets."
 homepage: ""
-stars: 7138
-stars_per_day: 7138
-forks: 1294
-open_issues: 833
+stars: 10537
+stars_per_day: 3512
+forks: 1793
+open_issues: 1042
 created: 2026-12-05
-pushed_at: 2026-12-07
+pushed_at: 2026-12-08
 first_seen: 2026-12-07
 week: "2026-W50"
 month: "2026-12"
@@ -30,8 +30,8 @@ use_case: ""
 priority: high
 ring: assess
 discovered_via: "GitHub Trending"
-appearances: 1
-next_review: "2026-12-10"
+appearances: 2
+next_review: "2026-12-11"
 contributor_count: 5
 engagement: "medium"
 issue_close_rate: 49
@@ -42,7 +42,7 @@ last_release_days: 0
 release_cadence: "weekly"
 verdict: ""
 ring_history: "assess@2026-12-07"
-star_history: "2026-12-07:7138"
+star_history: "2026-12-07:7138,2026-12-08:10537"
 tags:
   - github
   - "category/other"
@@ -538,4 +538,5 @@ _按時間記錄，每次接觸時追加一段（最新在上）_
 
 ## 出現記錄
 
+- [[2026-12-08|2026-12-08]] — 再次上榜，10.5k stars
 - [[2026-12-07|2026-12-07]] — 首次收錄，7.1k stars
