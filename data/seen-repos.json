@@ -5811,10 +5811,10 @@
   },
   "mxhm11cr/WSM": {
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-08",
-    "times_seen": 5,
+    "last_seen": "2026-12-09",
+    "times_seen": 6,
     "stars_first": 2231,
-    "stars_last": 5450
+    "stars_last": 6228
   },
   "lobomfz/VIctory-xmem": {
     "first_seen": "2026-12-04",
@@ -5860,10 +5860,10 @@
   },
   "luka0x12/Lyra": {
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-08",
-    "times_seen": 4,
+    "last_seen": "2026-12-09",
+    "times_seen": 5,
     "stars_first": 1514,
-    "stars_last": 1850
+    "stars_last": 1904
   },
   "EchoStretch/kstuff-ng": {
     "first_seen": "2026-12-05",
@@ -5916,10 +5916,10 @@
   },
   "larpcity/larp": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-08",
-    "times_seen": 2,
+    "last_seen": "2026-12-09",
+    "times_seen": 3,
     "stars_first": 7138,
-    "stars_last": 10537
+    "stars_last": 13183
   },
   "ibelick/skills": {
     "first_seen": "2026-12-07",
@@ -5930,31 +5930,31 @@
   },
   "HKUDS/Game-Anything": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-08",
-    "times_seen": 2,
+    "last_seen": "2026-12-09",
+    "times_seen": 3,
     "stars_first": 1365,
-    "stars_last": 3171
+    "stars_last": 3966
   },
   "wrong-nebula/sculta": {
     "first_seen": "2026-12-08",
-    "last_seen": "2026-12-08",
-    "times_seen": 1,
+    "last_seen": "2026-12-09",
+    "times_seen": 2,
     "stars_first": 13375,
-    "stars_last": 13375
+    "stars_last": 14747
   },
   "MiniMax-AI/MFlashKV": {
     "first_seen": "2026-12-08",
-    "last_seen": "2026-12-08",
-    "times_seen": 1,
+    "last_seen": "2026-12-09",
+    "times_seen": 2,
     "stars_first": 2107,
-    "stars_last": 2107
+    "stars_last": 2535
   },
   "xikhar/pixelcore": {
     "first_seen": "2026-12-08",
-    "last_seen": "2026-12-08",
-    "times_seen": 1,
+    "last_seen": "2026-12-09",
+    "times_seen": 2,
     "stars_first": 1732,
-    "stars_last": 1732
+    "stars_last": 2149
   },
   "google-deepmind/formal-papers": {
     "first_seen": "2026-12-08",
@@ -5962,5 +5962,26 @@
     "times_seen": 1,
     "stars_first": 1355,
     "stars_last": 1355
+  },
+  "RitOnchain/awesome-claude-trading": {
+    "first_seen": "2026-12-09",
+    "last_seen": "2026-12-09",
+    "times_seen": 1,
+    "stars_first": 2427,
+    "stars_last": 2427
+  },
+  "sai2fast/zword": {
+    "first_seen": "2026-12-09",
+    "last_seen": "2026-12-09",
+    "times_seen": 1,
+    "stars_first": 1644,
+    "stars_last": 1644
+  },
+  "atomsprout/vphone-windows": {
+    "first_seen": "2026-12-09",
+    "last_seen": "2026-12-09",
+    "times_seen": 1,
+    "stars_first": 1443,
+    "stars_last": 1443
   }
 }

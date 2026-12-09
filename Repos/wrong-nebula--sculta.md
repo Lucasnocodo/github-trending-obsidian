@@ -7,12 +7,12 @@ language: Rust
 license: GPL-3.0
 description: "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server"
 homepage: ""
-stars: 13375
-stars_per_day: 2675
-forks: 1083
-open_issues: 134
+stars: 14747
+stars_per_day: 2458
+forks: 1213
+open_issues: 135
 created: 2026-12-02
-pushed_at: 2026-12-08
+pushed_at: 2026-12-09
 first_seen: 2026-12-08
 week: "2026-W50"
 month: "2026-12"
@@ -30,8 +30,8 @@ use_case: ""
 priority: high
 ring: assess
 discovered_via: "GitHub Trending"
-appearances: 1
-next_review: "2026-12-11"
+appearances: 2
+next_review: "2026-12-12"
 contributor_count: 5
 engagement: "low"
 issue_close_rate: 36
@@ -42,7 +42,7 @@ last_release_days: 1
 release_cadence: "weekly"
 verdict: ""
 ring_history: "assess@2026-12-08"
-star_history: "2026-12-08:13375"
+star_history: "2026-12-08:13375,2026-12-09:14747"
 tags:
   - github
   - "category/other"
@@ -582,4 +582,5 @@ _按時間記錄，每次接觸時追加一段（最新在上）_
 
 ## 出現記錄
 
+- [[2026-12-09|2026-12-09]] — 再次上榜，14.7k stars
 - [[2026-12-08|2026-12-08]] — 首次收錄，13.4k stars
