@@ -7,12 +7,12 @@ language: Rust
 license: Apache-2.0
 description: "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes."
 homepage: "https://zword.to/"
-stars: 1644
-stars_per_day: 822
-forks: 196
-open_issues: 23
+stars: 2030
+stars_per_day: 677
+forks: 249
+open_issues: 14
 created: 2026-12-07
-pushed_at: 2026-12-09
+pushed_at: 2026-12-10
 first_seen: 2026-12-09
 week: "2026-W50"
 month: "2026-12"
@@ -30,8 +30,8 @@ use_case: ""
 priority: high
 ring: assess
 discovered_via: "GitHub Trending"
-appearances: 1
-next_review: "2026-12-12"
+appearances: 2
+next_review: "2026-12-13"
 contributor_count: 1
 engagement: "medium"
 issue_close_rate: 34
@@ -42,7 +42,7 @@ last_release_days: -1
 release_cadence: "never"
 verdict: ""
 ring_history: "assess@2026-12-09"
-star_history: "2026-12-09:1644"
+star_history: "2026-12-09:1644,2026-12-10:2030"
 tags:
   - github
   - "category/other"
@@ -577,4 +577,5 @@ _按時間記錄，每次接觸時追加一段（最新在上）_
 
 ## 出現記錄
 
+- [[2026-12-10|2026-12-10]] — 再次上榜，2.0k stars
 - [[2026-12-09|2026-12-09]] — 首次收錄，1.6k stars

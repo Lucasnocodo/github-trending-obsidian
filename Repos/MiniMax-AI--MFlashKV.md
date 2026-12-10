@@ -7,12 +7,12 @@ language: C++
 license: MIT
 description: ""
 homepage: ""
-stars: 2535
-stars_per_day: 634
-forks: 232
-open_issues: 13
+stars: 2813
+stars_per_day: 563
+forks: 282
+open_issues: 18
 created: 2026-12-05
-pushed_at: 2026-12-06
+pushed_at: 2026-12-10
 first_seen: 2026-12-08
 week: "2026-W50"
 month: "2026-12"
@@ -30,10 +30,10 @@ use_case: ""
 priority: high
 ring: assess
 discovered_via: "GitHub Trending"
-appearances: 2
-next_review: "2026-12-12"
+appearances: 3
+next_review: "2026-12-13"
 contributor_count: 2
-engagement: "low"
+engagement: "medium"
 issue_close_rate: 0
 repo_size_kb: 2097
 readme_length: 8842
@@ -42,7 +42,7 @@ last_release_days: -1
 release_cadence: "never"
 verdict: ""
 ring_history: "assess@2026-12-08"
-star_history: "2026-12-08:2107,2026-12-09:2535"
+star_history: "2026-12-08:2107,2026-12-09:2535,2026-12-10:2813"
 tags:
   - github
   - "category/other"
@@ -574,5 +574,6 @@ _按時間記錄，每次接觸時追加一段（最新在上）_
 
 ## 出現記錄
 
+- [[2026-12-10|2026-12-10]] — 再次上榜，2.8k stars
 - [[2026-12-09|2026-12-09]] — 再次上榜，2.5k stars
 - [[2026-12-08|2026-12-08]] — 首次收錄，2.1k stars
