@@ -5916,10 +5916,10 @@
   },
   "larpcity/larp": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-10",
-    "times_seen": 4,
+    "last_seen": "2026-12-11",
+    "times_seen": 5,
     "stars_first": 7138,
-    "stars_last": 15269
+    "stars_last": 15959
   },
   "ibelick/skills": {
     "first_seen": "2026-12-07",
@@ -5930,10 +5930,10 @@
   },
   "HKUDS/Game-Anything": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-10",
-    "times_seen": 4,
+    "last_seen": "2026-12-11",
+    "times_seen": 5,
     "stars_first": 1365,
-    "stars_last": 5641
+    "stars_last": 6148
   },
   "wrong-nebula/sculta": {
     "first_seen": "2026-12-08",
@@ -5944,17 +5944,17 @@
   },
   "MiniMax-AI/MFlashKV": {
     "first_seen": "2026-12-08",
-    "last_seen": "2026-12-10",
-    "times_seen": 3,
+    "last_seen": "2026-12-11",
+    "times_seen": 4,
     "stars_first": 2107,
-    "stars_last": 2813
+    "stars_last": 2973
   },
   "xikhar/pixelcore": {
     "first_seen": "2026-12-08",
-    "last_seen": "2026-12-10",
-    "times_seen": 3,
+    "last_seen": "2026-12-11",
+    "times_seen": 4,
     "stars_first": 1732,
-    "stars_last": 2363
+    "stars_last": 2543
   },
   "google-deepmind/formal-papers": {
     "first_seen": "2026-12-08",
@@ -5965,10 +5965,10 @@
   },
   "RitOnchain/awesome-claude-trading": {
     "first_seen": "2026-12-09",
-    "last_seen": "2026-12-10",
-    "times_seen": 2,
+    "last_seen": "2026-12-11",
+    "times_seen": 3,
     "stars_first": 2427,
-    "stars_last": 4138
+    "stars_last": 4312
   },
   "sai2fast/zword": {
     "first_seen": "2026-12-09",
@@ -5986,24 +5986,24 @@
   },
   "tiann/iDroid": {
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-10",
-    "times_seen": 1,
+    "last_seen": "2026-12-11",
+    "times_seen": 2,
     "stars_first": 3890,
-    "stars_last": 3890
+    "stars_last": 7310
   },
   "Covex-Code/covex-neuron": {
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-10",
-    "times_seen": 1,
+    "last_seen": "2026-12-11",
+    "times_seen": 2,
     "stars_first": 2740,
-    "stars_last": 2740
+    "stars_last": 3253
   },
   "51bodila/quant-trading-math": {
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-10",
-    "times_seen": 1,
+    "last_seen": "2026-12-11",
+    "times_seen": 2,
     "stars_first": 2240,
-    "stars_last": 2240
+    "stars_last": 3285
   },
   "QwinkleTee/fastsh": {
     "first_seen": "2026-12-10",
@@ -6011,5 +6011,19 @@
     "times_seen": 1,
     "stars_first": 1805,
     "stars_last": 1805
+  },
+  "51bodila/all-uncensored-ai": {
+    "first_seen": "2026-12-11",
+    "last_seen": "2026-12-11",
+    "times_seen": 1,
+    "stars_first": 3996,
+    "stars_last": 3996
+  },
+  "skuza-oss/vodka": {
+    "first_seen": "2026-12-11",
+    "last_seen": "2026-12-11",
+    "times_seen": 1,
+    "stars_first": 2793,
+    "stars_last": 2793
   }
 }

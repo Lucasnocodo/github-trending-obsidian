@@ -7,9 +7,9 @@ language: JavaScript
 license: MIT
 description: "An Agent Skill for making pixel art games and animations"
 homepage: ""
-stars: 2363
-stars_per_day: 394
-forks: 198
+stars: 2543
+stars_per_day: 363
+forks: 205
 open_issues: 5
 created: 2026-12-04
 pushed_at: 2026-12-05
@@ -30,8 +30,8 @@ use_case: ""
 priority: high
 ring: assess
 discovered_via: "GitHub Trending"
-appearances: 3
-next_review: "2026-12-13"
+appearances: 4
+next_review: "2026-12-14"
 contributor_count: 1
 engagement: "low"
 issue_close_rate: 0
@@ -42,7 +42,7 @@ last_release_days: 3
 release_cadence: "weekly"
 verdict: ""
 ring_history: "assess@2026-12-08"
-star_history: "2026-12-08:1732,2026-12-09:2149,2026-12-10:2363"
+star_history: "2026-12-08:1732,2026-12-09:2149,2026-12-10:2363,2026-12-11:2543"
 tags:
   - github
   - "category/other"
@@ -568,6 +568,7 @@ _按時間記錄，每次接觸時追加一段（最新在上）_
 
 ## 出現記錄
 
+- [[2026-12-11|2026-12-11]] — 再次上榜，2.5k stars
 - [[2026-12-10|2026-12-10]] — 再次上榜，2.4k stars
 - [[2026-12-09|2026-12-09]] — 再次上榜，2.1k stars
 - [[2026-12-08|2026-12-08]] — 首次收錄，1.7k stars
