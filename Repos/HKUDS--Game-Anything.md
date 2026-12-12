@@ -7,10 +7,10 @@ language: JavaScript
 license: MIT
 description: "Game-Anything: Play Games. Learn Anything"
 homepage: "https://agx.cool"
-stars: 6148
-stars_per_day: 1230
-forks: 572
-open_issues: 17
+stars: 6416
+stars_per_day: 1069
+forks: 600
+open_issues: 24
 created: 2026-12-06
 pushed_at: 2026-12-11
 first_seen: 2026-12-07
@@ -30,8 +30,8 @@ use_case: ""
 priority: high
 ring: assess
 discovered_via: "GitHub Trending"
-appearances: 5
-next_review: "2026-12-14"
+appearances: 6
+next_review: "2026-12-15"
 contributor_count: 2
 engagement: "low"
 issue_close_rate: -1
@@ -42,7 +42,7 @@ last_release_days: -1
 release_cadence: "never"
 verdict: ""
 ring_history: "assess@2026-12-07"
-star_history: "2026-12-07:1365,2026-12-08:3171,2026-12-09:3966,2026-12-10:5641,2026-12-11:6148"
+star_history: "2026-12-07:1365,2026-12-08:3171,2026-12-09:3966,2026-12-10:5641,2026-12-11:6148,2026-12-12:6416"
 tags:
   - github
   - "category/other"
@@ -715,6 +715,7 @@ _按時間記錄，每次接觸時追加一段（最新在上）_
 
 ## 出現記錄
 
+- [[2026-12-12|2026-12-12]] — 再次上榜，6.4k stars
 - [[2026-12-11|2026-12-11]] — 再次上榜，6.1k stars
 - [[2026-12-10|2026-12-10]] — 再次上榜，5.6k stars
 - [[2026-12-09|2026-12-09]] — 再次上榜，4.0k stars

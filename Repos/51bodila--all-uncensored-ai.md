@@ -7,9 +7,9 @@ language: Python
 license: MIT
 description: "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private."
 homepage: "https://0xcodila.com/uncensored-ai/"
-stars: 3996
-stars_per_day: 3996
-forks: 388
+stars: 5530
+stars_per_day: 5530
+forks: 562
 open_issues: 38
 created: 2026-12-10
 pushed_at: 2026-12-10
@@ -30,10 +30,10 @@ use_case: ""
 priority: high
 ring: assess
 discovered_via: "GitHub Trending"
-appearances: 1
-next_review: "2026-12-14"
+appearances: 2
+next_review: "2026-12-15"
 contributor_count: 2
-engagement: "low"
+engagement: "medium"
 issue_close_rate: 0
 repo_size_kb: 5312
 readme_length: 9982
@@ -42,7 +42,7 @@ last_release_days: -1
 release_cadence: "never"
 verdict: ""
 ring_history: "assess@2026-12-11"
-star_history: "2026-12-11:3996"
+star_history: "2026-12-11:3996,2026-12-12:5530"
 tags:
   - github
   - "category/other"
@@ -581,4 +581,5 @@ _按時間記錄，每次接觸時追加一段（最新在上）_
 
 ## 出現記錄
 
+- [[2026-12-12|2026-12-12]] — 再次上榜，5.5k stars
 - [[2026-12-11|2026-12-11]] — 首次收錄，4.0k stars

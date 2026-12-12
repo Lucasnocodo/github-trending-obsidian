@@ -7,12 +7,12 @@ language: Python
 license: Apache-2.0
 description: ""
 homepage: ""
-stars: 3253
-stars_per_day: 542
-forks: 1663
-open_issues: 4
+stars: 3473
+stars_per_day: 496
+forks: 1805
+open_issues: 11
 created: 2026-12-05
-pushed_at: 2026-12-11
+pushed_at: 2026-12-12
 first_seen: 2026-12-10
 week: "2026-W50"
 month: "2026-12"
@@ -30,8 +30,8 @@ use_case: ""
 priority: high
 ring: assess
 discovered_via: "GitHub Trending"
-appearances: 2
-next_review: "2026-12-14"
+appearances: 3
+next_review: "2026-12-15"
 contributor_count: 5
 engagement: "high"
 issue_close_rate: 33
@@ -42,7 +42,7 @@ last_release_days: -1
 release_cadence: "never"
 verdict: ""
 ring_history: "assess@2026-12-10"
-star_history: "2026-12-10:2740,2026-12-11:3253"
+star_history: "2026-12-10:2740,2026-12-11:3253,2026-12-12:3473"
 tags:
   - github
   - "category/other"
@@ -621,5 +621,6 @@ _按時間記錄，每次接觸時追加一段（最新在上）_
 
 ## 出現記錄
 
+- [[2026-12-12|2026-12-12]] — 再次上榜，3.5k stars
 - [[2026-12-11|2026-12-11]] — 再次上榜，3.3k stars
 - [[2026-12-10|2026-12-10]] — 首次收錄，2.7k stars
