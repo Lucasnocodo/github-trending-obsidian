@@ -7,12 +7,12 @@ language: TypeScript
 license: AGPL-3.0
 description: "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)"
 homepage: "https://langcore-live2d-studio.togetherconsider.workers.dev"
-stars: 2833
-stars_per_day: 944
-forks: 323
-open_issues: 40
+stars: 3034
+stars_per_day: 759
+forks: 343
+open_issues: 36
 created: 2026-12-09
-pushed_at: 2026-12-12
+pushed_at: 2026-12-13
 first_seen: 2026-12-12
 week: "2026-W50"
 month: "2026-12"
@@ -30,8 +30,8 @@ use_case: ""
 priority: high
 ring: assess
 discovered_via: "GitHub Trending"
-appearances: 1
-next_review: "2026-12-15"
+appearances: 2
+next_review: "2026-12-16"
 contributor_count: 5
 engagement: "medium"
 issue_close_rate: 69
@@ -42,7 +42,7 @@ last_release_days: 1
 release_cadence: "weekly"
 verdict: ""
 ring_history: "assess@2026-12-12"
-star_history: "2026-12-12:2833"
+star_history: "2026-12-12:2833,2026-12-13:3034"
 tags:
   - github
   - "category/other"
@@ -727,4 +727,5 @@ _按時間記錄，每次接觸時追加一段（最新在上）_
 
 ## 出現記錄
 
+- [[2026-12-13|2026-12-13]] — 再次上榜，3.0k stars
 - [[2026-12-12|2026-12-12]] — 首次收錄，2.8k stars
