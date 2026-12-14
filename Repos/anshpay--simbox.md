@@ -7,12 +7,12 @@ language: Python
 license: MIT
 description: "Run Apple's ecosystem at near-native speed on Linux, zero-VM iOS/iPadOS/watchOS/tvOS 27.2 simulators, Mac-free SwiftUI/XCTest dev, and 316ms instant-wake macOS KVM."
 homepage: ""
-stars: 3050
-stars_per_day: 610
-forks: 292
-open_issues: 8
+stars: 3293
+stars_per_day: 549
+forks: 304
+open_issues: 14
 created: 2026-12-08
-pushed_at: 2026-12-13
+pushed_at: 2026-12-14
 first_seen: 2026-12-13
 week: "2026-W51"
 month: "2026-12"
@@ -30,8 +30,8 @@ use_case: ""
 priority: high
 ring: assess
 discovered_via: "GitHub Trending"
-appearances: 1
-next_review: "2026-12-16"
+appearances: 2
+next_review: "2026-12-17"
 contributor_count: 3
 engagement: "low"
 issue_close_rate: 47
@@ -42,7 +42,7 @@ last_release_days: 2
 release_cadence: "weekly"
 verdict: ""
 ring_history: "assess@2026-12-13"
-star_history: "2026-12-13:3050"
+star_history: "2026-12-13:3050,2026-12-14:3293"
 tags:
   - github
   - "category/other"
@@ -639,4 +639,5 @@ _按時間記錄，每次接觸時追加一段（最新在上）_
 
 ## 出現記錄
 
+- [[2026-12-14|2026-12-14]] — 再次上榜，3.3k stars
 - [[2026-12-13|2026-12-13]] — 首次收錄，3.0k stars

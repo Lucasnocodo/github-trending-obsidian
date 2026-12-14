@@ -7,12 +7,12 @@ language: C++
 license: GPL-3.0
 description: "Open an app. You're in iOS."
 homepage: "https://idroid.run/"
-stars: 11005
-stars_per_day: 2751
-forks: 1188
-open_issues: 520
+stars: 12632
+stars_per_day: 2526
+forks: 1371
+open_issues: 466
 created: 2026-12-09
-pushed_at: 2026-12-13
+pushed_at: 2026-12-14
 first_seen: 2026-12-10
 week: "2026-W50"
 month: "2026-12"
@@ -30,8 +30,8 @@ use_case: ""
 priority: high
 ring: assess
 discovered_via: "GitHub Trending"
-appearances: 4
-next_review: "2026-12-16"
+appearances: 5
+next_review: "2026-12-17"
 contributor_count: 5
 engagement: "medium"
 issue_close_rate: 54
@@ -42,7 +42,7 @@ last_release_days: 0
 release_cadence: "weekly"
 verdict: ""
 ring_history: "assess@2026-12-10"
-star_history: "2026-12-10:3890,2026-12-11:7310,2026-12-12:9543,2026-12-13:11005"
+star_history: "2026-12-10:3890,2026-12-11:7310,2026-12-12:9543,2026-12-13:11005,2026-12-14:12632"
 tags:
   - github
   - "category/other"
@@ -653,6 +653,7 @@ _按時間記錄，每次接觸時追加一段（最新在上）_
 
 ## 出現記錄
 
+- [[2026-12-14|2026-12-14]] — 再次上榜，12.6k stars
 - [[2026-12-13|2026-12-13]] — 再次上榜，11.0k stars
 - [[2026-12-12|2026-12-12]] — 再次上榜，9.5k stars
 - [[2026-12-11|2026-12-11]] — 再次上榜，7.3k stars

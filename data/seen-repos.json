@@ -5965,17 +5965,17 @@
   },
   "RitOnchain/awesome-claude-trading": {
     "first_seen": "2026-12-09",
-    "last_seen": "2026-12-13",
-    "times_seen": 5,
+    "last_seen": "2026-12-14",
+    "times_seen": 6,
     "stars_first": 2427,
-    "stars_last": 4495
+    "stars_last": 4550
   },
   "sai2fast/zword": {
     "first_seen": "2026-12-09",
-    "last_seen": "2026-12-13",
-    "times_seen": 3,
+    "last_seen": "2026-12-14",
+    "times_seen": 4,
     "stars_first": 1644,
-    "stars_last": 2736
+    "stars_last": 2930
   },
   "atomsprout/vphone-windows": {
     "first_seen": "2026-12-09",
@@ -5986,10 +5986,10 @@
   },
   "tiann/iDroid": {
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-13",
-    "times_seen": 4,
+    "last_seen": "2026-12-14",
+    "times_seen": 5,
     "stars_first": 3890,
-    "stars_last": 11005
+    "stars_last": 12632
   },
   "Covex-Code/covex-neuron": {
     "first_seen": "2026-12-10",
@@ -6000,10 +6000,10 @@
   },
   "51bodila/quant-trading-math": {
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-13",
-    "times_seen": 4,
+    "last_seen": "2026-12-14",
+    "times_seen": 5,
     "stars_first": 2240,
-    "stars_last": 3718
+    "stars_last": 3872
   },
   "QwinkleTee/fastsh": {
     "first_seen": "2026-12-10",
@@ -6014,10 +6014,10 @@
   },
   "51bodila/all-uncensored-ai": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-13",
-    "times_seen": 3,
+    "last_seen": "2026-12-14",
+    "times_seen": 4,
     "stars_first": 3996,
-    "stars_last": 6076
+    "stars_last": 6567
   },
   "skuza-oss/vodka": {
     "first_seen": "2026-12-11",
@@ -6028,23 +6028,37 @@
   },
   "Misakago/langcore-live2d-studio": {
     "first_seen": "2026-12-12",
-    "last_seen": "2026-12-13",
-    "times_seen": 2,
+    "last_seen": "2026-12-14",
+    "times_seen": 3,
     "stars_first": 2833,
-    "stars_last": 3034
+    "stars_last": 3238
   },
   "anshpay/simbox": {
     "first_seen": "2026-12-13",
-    "last_seen": "2026-12-13",
-    "times_seen": 1,
+    "last_seen": "2026-12-14",
+    "times_seen": 2,
     "stars_first": 3050,
-    "stars_last": 3050
+    "stars_last": 3293
   },
   "QwenLM/Qwen-SVG": {
     "first_seen": "2026-12-13",
-    "last_seen": "2026-12-13",
-    "times_seen": 1,
+    "last_seen": "2026-12-14",
+    "times_seen": 2,
     "stars_first": 3040,
-    "stars_last": 3040
+    "stars_last": 3207
+  },
+  "RitOnchain/awesome-free-ai-apis": {
+    "first_seen": "2026-12-14",
+    "last_seen": "2026-12-14",
+    "times_seen": 1,
+    "stars_first": 2807,
+    "stars_last": 2807
+  },
+  "ACE-Music/ACE-Music-V1-Flash": {
+    "first_seen": "2026-12-14",
+    "last_seen": "2026-12-14",
+    "times_seen": 1,
+    "stars_first": 2296,
+    "stars_last": 2296
   }
 }
