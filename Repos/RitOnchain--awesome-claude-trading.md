@@ -7,10 +7,10 @@ language: Python
 license: NOASSERTION
 description: "Curated list of awesome Claude trading resources."
 homepage: "https://x.com/RitOnchain"
-stars: 4550
-stars_per_day: 758
-forks: 678
-open_issues: 19
+stars: 4623
+stars_per_day: 660
+forks: 688
+open_issues: 20
 created: 2026-12-08
 pushed_at: 2026-12-09
 first_seen: 2026-12-09
@@ -30,8 +30,8 @@ use_case: ""
 priority: high
 ring: assess
 discovered_via: "GitHub Trending"
-appearances: 6
-next_review: "2026-12-17"
+appearances: 7
+next_review: "2026-12-18"
 contributor_count: 2
 engagement: "medium"
 issue_close_rate: 0
@@ -42,7 +42,7 @@ last_release_days: -1
 release_cadence: "never"
 verdict: ""
 ring_history: "assess@2026-12-09"
-star_history: "2026-12-09:2427,2026-12-10:4138,2026-12-11:4312,2026-12-12:4400,2026-12-13:4495,2026-12-14:4550"
+star_history: "2026-12-09:2427,2026-12-10:4138,2026-12-11:4312,2026-12-12:4400,2026-12-13:4495,2026-12-14:4550,2026-12-15:4623"
 tags:
   - github
   - "category/other"
@@ -578,6 +578,7 @@ _按時間記錄，每次接觸時追加一段（最新在上）_
 
 ## 出現記錄
 
+- [[2026-12-15|2026-12-15]] — 再次上榜，4.6k stars
 - [[2026-12-14|2026-12-14]] — 再次上榜，4.5k stars
 - [[2026-12-13|2026-12-13]] — 再次上榜，4.5k stars
 - [[2026-12-12|2026-12-12]] — 再次上榜，4.4k stars

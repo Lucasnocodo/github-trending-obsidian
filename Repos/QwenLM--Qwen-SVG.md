@@ -7,9 +7,9 @@ language: N/A
 license: N/A
 description: ""
 homepage: ""
-stars: 3207
-stars_per_day: 535
-forks: 134
+stars: 3324
+stars_per_day: 475
+forks: 141
 open_issues: 8
 created: 2026-12-08
 pushed_at: 2026-12-11
@@ -30,8 +30,8 @@ use_case: ""
 priority: high
 ring: assess
 discovered_via: "GitHub Trending"
-appearances: 2
-next_review: "2026-12-17"
+appearances: 3
+next_review: "2026-12-18"
 contributor_count: 5
 engagement: "low"
 issue_close_rate: 0
@@ -42,7 +42,7 @@ last_release_days: -1
 release_cadence: "never"
 verdict: ""
 ring_history: "assess@2026-12-13"
-star_history: "2026-12-13:3040,2026-12-14:3207"
+star_history: "2026-12-13:3040,2026-12-14:3207,2026-12-15:3324"
 tags:
   - github
   - "category/other"
@@ -529,5 +529,6 @@ _按時間記錄，每次接觸時追加一段（最新在上）_
 
 ## 出現記錄
 
+- [[2026-12-15|2026-12-15]] — 再次上榜，3.3k stars
 - [[2026-12-14|2026-12-14]] — 再次上榜，3.2k stars
 - [[2026-12-13|2026-12-13]] — 首次收錄，3.0k stars

@@ -7,12 +7,12 @@ language: Python
 license: Apache-2.0
 description: "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++."
 homepage: "https://acemusic.ai"
-stars: 2296
-stars_per_day: 765
-forks: 185
-open_issues: 34
+stars: 2659
+stars_per_day: 665
+forks: 225
+open_issues: 33
 created: 2026-12-11
-pushed_at: 2026-12-14
+pushed_at: 2026-12-15
 first_seen: 2026-12-14
 week: "2026-W51"
 month: "2026-12"
@@ -30,8 +30,8 @@ use_case: ""
 priority: high
 ring: assess
 discovered_via: "GitHub Trending"
-appearances: 1
-next_review: "2026-12-17"
+appearances: 2
+next_review: "2026-12-18"
 contributor_count: 5
 engagement: "low"
 issue_close_rate: 48
@@ -42,7 +42,7 @@ last_release_days: 0
 release_cadence: "weekly"
 verdict: ""
 ring_history: "assess@2026-12-14"
-star_history: "2026-12-14:2296"
+star_history: "2026-12-14:2296,2026-12-15:2659"
 tags:
   - github
   - "category/other"
@@ -632,4 +632,5 @@ _按時間記錄，每次接觸時追加一段（最新在上）_
 
 ## 出現記錄
 
+- [[2026-12-15|2026-12-15]] — 再次上榜，2.7k stars
 - [[2026-12-14|2026-12-14]] — 首次收錄，2.3k stars
