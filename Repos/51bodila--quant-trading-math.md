@@ -7,9 +7,9 @@ language: Python
 license: MIT
 description: "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included."
 homepage: "https://quant-trading-math.fullist.dev"
-stars: 3976
-stars_per_day: 795
-forks: 874
+stars: 4023
+stars_per_day: 671
+forks: 880
 open_issues: 8
 created: 2026-12-09
 pushed_at: 2026-12-10
@@ -30,8 +30,8 @@ use_case: ""
 priority: high
 ring: assess
 discovered_via: "GitHub Trending"
-appearances: 6
-next_review: "2026-12-18"
+appearances: 7
+next_review: "2026-12-19"
 contributor_count: 1
 engagement: "medium"
 issue_close_rate: -1
@@ -42,7 +42,7 @@ last_release_days: -1
 release_cadence: "never"
 verdict: ""
 ring_history: "assess@2026-12-10"
-star_history: "2026-12-10:2240,2026-12-11:3285,2026-12-12:3614,2026-12-13:3718,2026-12-14:3872,2026-12-15:3976"
+star_history: "2026-12-10:2240,2026-12-11:3285,2026-12-12:3614,2026-12-13:3718,2026-12-14:3872,2026-12-15:3976,2026-12-16:4023"
 tags:
   - github
   - "category/other"
@@ -555,6 +555,7 @@ _按時間記錄，每次接觸時追加一段（最新在上）_
 
 ## 出現記錄
 
+- [[2026-12-16|2026-12-16]] — 再次上榜，4.0k stars
 - [[2026-12-15|2026-12-15]] — 再次上榜，4.0k stars
 - [[2026-12-14|2026-12-14]] — 再次上榜，3.9k stars
 - [[2026-12-13|2026-12-13]] — 再次上榜，3.7k stars

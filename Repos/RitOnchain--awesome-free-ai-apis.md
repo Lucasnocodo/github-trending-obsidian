@@ -7,9 +7,9 @@ language: Python
 license: NOASSERTION
 description: "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month."
 homepage: "https://x.com/RitOnchain"
-stars: 2935
-stars_per_day: 587
-forks: 356
+stars: 3020
+stars_per_day: 604
+forks: 360
 open_issues: 13
 created: 2026-12-10
 pushed_at: 2026-12-10
@@ -30,8 +30,8 @@ use_case: ""
 priority: high
 ring: assess
 discovered_via: "GitHub Trending"
-appearances: 2
-next_review: "2026-12-18"
+appearances: 3
+next_review: "2026-12-19"
 contributor_count: 1
 engagement: "medium"
 issue_close_rate: 0
@@ -42,7 +42,7 @@ last_release_days: -1
 release_cadence: "never"
 verdict: ""
 ring_history: "assess@2026-12-14"
-star_history: "2026-12-14:2807,2026-12-15:2935"
+star_history: "2026-12-14:2807,2026-12-15:2935,2026-12-16:3020"
 tags:
   - github
   - "category/other"
@@ -569,5 +569,6 @@ _按時間記錄，每次接觸時追加一段（最新在上）_
 
 ## 出現記錄
 
+- [[2026-12-16|2026-12-16]] — 再次上榜，3.0k stars
 - [[2026-12-15|2026-12-15]] — 再次上榜，2.9k stars
 - [[2026-12-14|2026-12-14]] — 首次收錄，2.8k stars
