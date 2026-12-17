@@ -6014,10 +6014,10 @@
   },
   "51bodila/all-uncensored-ai": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-16",
-    "times_seen": 6,
+    "last_seen": "2026-12-17",
+    "times_seen": 7,
     "stars_first": 3996,
-    "stars_last": 7075
+    "stars_last": 7193
   },
   "skuza-oss/vodka": {
     "first_seen": "2026-12-11",
@@ -6049,44 +6049,65 @@
   },
   "RitOnchain/awesome-free-ai-apis": {
     "first_seen": "2026-12-14",
-    "last_seen": "2026-12-16",
-    "times_seen": 3,
+    "last_seen": "2026-12-17",
+    "times_seen": 4,
     "stars_first": 2807,
-    "stars_last": 3020
+    "stars_last": 3063
   },
   "ACE-Music/ACE-Music-V1-Flash": {
     "first_seen": "2026-12-14",
-    "last_seen": "2026-12-16",
-    "times_seen": 3,
+    "last_seen": "2026-12-17",
+    "times_seen": 4,
     "stars_first": 2296,
-    "stars_last": 2835
+    "stars_last": 3438
   },
   "walidboulanouar/freefall": {
     "first_seen": "2026-12-15",
-    "last_seen": "2026-12-16",
-    "times_seen": 2,
+    "last_seen": "2026-12-17",
+    "times_seen": 3,
     "stars_first": 5264,
-    "stars_last": 13151
+    "stars_last": 20997
   },
   "anomalyco/blood": {
     "first_seen": "2026-12-16",
-    "last_seen": "2026-12-16",
-    "times_seen": 1,
+    "last_seen": "2026-12-17",
+    "times_seen": 2,
     "stars_first": 2164,
-    "stars_last": 2164
+    "stars_last": 2287
   },
   "petergpt/cpp-3d-styles": {
     "first_seen": "2026-12-16",
-    "last_seen": "2026-12-16",
-    "times_seen": 1,
+    "last_seen": "2026-12-17",
+    "times_seen": 2,
     "stars_first": 2047,
-    "stars_last": 2047
+    "stars_last": 2132
   },
   "anomalyco/tear": {
     "first_seen": "2026-12-16",
-    "last_seen": "2026-12-16",
-    "times_seen": 1,
+    "last_seen": "2026-12-17",
+    "times_seen": 2,
     "stars_first": 1930,
-    "stars_last": 1930
+    "stars_last": 1971
+  },
+  "saadkamal/opensky": {
+    "first_seen": "2026-12-17",
+    "last_seen": "2026-12-17",
+    "times_seen": 1,
+    "stars_first": 3551,
+    "stars_last": 3551
+  },
+  "lostfnm/hotd0g": {
+    "first_seen": "2026-12-17",
+    "last_seen": "2026-12-17",
+    "times_seen": 1,
+    "stars_first": 2150,
+    "stars_last": 2150
+  },
+  "future-agi/omega": {
+    "first_seen": "2026-12-17",
+    "last_seen": "2026-12-17",
+    "times_seen": 1,
+    "stars_first": 1567,
+    "stars_last": 1567
   }
 }

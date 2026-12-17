@@ -7,12 +7,12 @@ language: TypeScript
 license: MIT
 description: "Deterministic simulation and model-based testing. Verify your code."
 homepage: ""
-stars: 1930
-stars_per_day: 386
-forks: 55
+stars: 1971
+stars_per_day: 329
+forks: 59
 open_issues: 40
 created: 2026-12-10
-pushed_at: 2026-12-16
+pushed_at: 2026-12-17
 first_seen: 2026-12-16
 week: "2026-W51"
 month: "2026-12"
@@ -30,8 +30,8 @@ use_case: ""
 priority: high
 ring: assess
 discovered_via: "GitHub Trending"
-appearances: 1
-next_review: "2026-12-19"
+appearances: 2
+next_review: "2026-12-20"
 contributor_count: 5
 engagement: "low"
 issue_close_rate: 53
@@ -42,7 +42,7 @@ last_release_days: 6
 release_cadence: "weekly"
 verdict: ""
 ring_history: "assess@2026-12-16"
-star_history: "2026-12-16:1930"
+star_history: "2026-12-16:1930,2026-12-17:1971"
 tags:
   - github
   - "category/other"
@@ -644,4 +644,5 @@ _按時間記錄，每次接觸時追加一段（最新在上）_
 
 ## 出現記錄
 
+- [[2026-12-17|2026-12-17]] — 再次上榜，2.0k stars
 - [[2026-12-16|2026-12-16]] — 首次收錄，1.9k stars

@@ -7,10 +7,10 @@ language: N/A
 license: MIT
 description: "A safe systems programming language with zero unsafe, typed effects, value semantics, and a self-hosting compiler."
 homepage: "https://blood-lang.org"
-stars: 2164
-stars_per_day: 541
-forks: 28
-open_issues: 13
+stars: 2287
+stars_per_day: 457
+forks: 31
+open_issues: 16
 created: 2026-12-12
 pushed_at: 2026-12-13
 first_seen: 2026-12-16
@@ -30,8 +30,8 @@ use_case: ""
 priority: high
 ring: assess
 discovered_via: "GitHub Trending"
-appearances: 1
-next_review: "2026-12-19"
+appearances: 2
+next_review: "2026-12-20"
 contributor_count: 1
 engagement: "low"
 issue_close_rate: 35
@@ -42,7 +42,7 @@ last_release_days: -1
 release_cadence: "never"
 verdict: ""
 ring_history: "assess@2026-12-16"
-star_history: "2026-12-16:2164"
+star_history: "2026-12-16:2164,2026-12-17:2287"
 tags:
   - github
   - "category/other"
@@ -513,4 +513,5 @@ _按時間記錄，每次接觸時追加一段（最新在上）_
 
 ## 出現記錄
 
+- [[2026-12-17|2026-12-17]] — 再次上榜，2.3k stars
 - [[2026-12-16|2026-12-16]] — 首次收錄，2.2k stars
