@@ -7,12 +7,12 @@ language: Python
 license: MIT
 description: "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model."
 homepage: "freefall.run"
-stars: 20997
-stars_per_day: 10499
-forks: 3767
-open_issues: 1402
+stars: 27090
+stars_per_day: 9030
+forks: 4767
+open_issues: 1686
 created: 2026-12-15
-pushed_at: 2026-12-17
+pushed_at: 2026-12-18
 first_seen: 2026-12-15
 week: "2026-W51"
 month: "2026-12"
@@ -30,8 +30,8 @@ use_case: ""
 priority: high
 ring: assess
 discovered_via: "GitHub Trending"
-appearances: 3
-next_review: "2026-12-20"
+appearances: 4
+next_review: "2026-12-21"
 contributor_count: 5
 engagement: "medium"
 issue_close_rate: 3
@@ -42,7 +42,7 @@ last_release_days: -1
 release_cadence: "never"
 verdict: ""
 ring_history: "assess@2026-12-15"
-star_history: "2026-12-15:5264,2026-12-16:13151,2026-12-17:20997"
+star_history: "2026-12-15:5264,2026-12-16:13151,2026-12-17:20997,2026-12-18:27090"
 tags:
   - github
   - "category/other"
@@ -584,6 +584,7 @@ _按時間記錄，每次接觸時追加一段（最新在上）_
 
 ## 出現記錄
 
+- [[2026-12-18|2026-12-18]] — 再次上榜，27.1k stars
 - [[2026-12-17|2026-12-17]] — 再次上榜，21.0k stars
 - [[2026-12-16|2026-12-16]] — 再次上榜，13.2k stars
 - [[2026-12-15|2026-12-15]] — 首次收錄，5.3k stars

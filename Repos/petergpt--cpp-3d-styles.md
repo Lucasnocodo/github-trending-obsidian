@@ -7,10 +7,10 @@ language: C++
 license: MIT
 description: "Explore 630 animation styles and 15 longer films. Find a look, study a shot and adapt the C++ to a new scene."
 homepage: "https://cpp-3d-styles.petergostev.chatgpt.site/"
-stars: 2132
-stars_per_day: 426
-forks: 276
-open_issues: 3
+stars: 2226
+stars_per_day: 371
+forks: 293
+open_issues: 4
 created: 2026-12-11
 pushed_at: 2026-12-12
 first_seen: 2026-12-16
@@ -30,8 +30,8 @@ use_case: ""
 priority: high
 ring: assess
 discovered_via: "GitHub Trending"
-appearances: 2
-next_review: "2026-12-20"
+appearances: 3
+next_review: "2026-12-21"
 contributor_count: 1
 engagement: "medium"
 issue_close_rate: 33
@@ -42,7 +42,7 @@ last_release_days: 4
 release_cadence: "weekly"
 verdict: ""
 ring_history: "assess@2026-12-16"
-star_history: "2026-12-16:2047,2026-12-17:2132"
+star_history: "2026-12-16:2047,2026-12-17:2132,2026-12-18:2226"
 tags:
   - github
   - "category/other"
@@ -522,5 +522,6 @@ _按時間記錄，每次接觸時追加一段（最新在上）_
 
 ## 出現記錄
 
+- [[2026-12-18|2026-12-18]] — 再次上榜，2.2k stars
 - [[2026-12-17|2026-12-17]] — 再次上榜，2.1k stars
 - [[2026-12-16|2026-12-16]] — 首次收錄，2.0k stars

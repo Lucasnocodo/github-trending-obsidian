@@ -7,9 +7,9 @@ language: Objective-C
 license: GPL-3.0
 description: ""
 homepage: ""
-stars: 2150
-stars_per_day: 430
-forks: 398
+stars: 2326
+stars_per_day: 388
+forks: 424
 open_issues: 1
 created: 2026-12-11
 pushed_at: 2026-12-11
@@ -30,8 +30,8 @@ use_case: ""
 priority: high
 ring: assess
 discovered_via: "GitHub Trending"
-appearances: 1
-next_review: "2026-12-20"
+appearances: 2
+next_review: "2026-12-21"
 contributor_count: 1
 engagement: "medium"
 issue_close_rate: 0
@@ -42,7 +42,7 @@ last_release_days: -1
 release_cadence: "never"
 verdict: ""
 ring_history: "assess@2026-12-17"
-star_history: "2026-12-17:2150"
+star_history: "2026-12-17:2150,2026-12-18:2326"
 tags:
   - github
   - "category/other"
@@ -576,4 +576,5 @@ _按時間記錄，每次接觸時追加一段（最新在上）_
 
 ## 出現記錄
 
+- [[2026-12-18|2026-12-18]] — 再次上榜，2.3k stars
 - [[2026-12-17|2026-12-17]] — 首次收錄，2.1k stars
