@@ -7,10 +7,10 @@ language: Swift
 license: GPL-3.0
 description: "iOS Wallet card face, status bar & system customization utility (iOS 16.0–27.3 RC)"
 homepage: ""
-stars: 1285
-stars_per_day: 257
-forks: 95
-open_issues: 62
+stars: 1338
+stars_per_day: 223
+forks: 97
+open_issues: 65
 created: 2026-12-12
 pushed_at: 2026-12-16
 first_seen: 2026-12-18
@@ -30,8 +30,8 @@ use_case: ""
 priority: high
 ring: assess
 discovered_via: "GitHub Trending"
-appearances: 1
-next_review: "2026-12-21"
+appearances: 2
+next_review: "2026-12-22"
 contributor_count: 3
 engagement: "low"
 issue_close_rate: 11
@@ -42,7 +42,7 @@ last_release_days: 2
 release_cadence: "weekly"
 verdict: ""
 ring_history: "assess@2026-12-18"
-star_history: "2026-12-18:1285"
+star_history: "2026-12-18:1285,2026-12-19:1338"
 tags:
   - github
   - "category/other"
@@ -519,4 +519,5 @@ _按時間記錄，每次接觸時追加一段（最新在上）_
 
 ## 出現記錄
 
+- [[2026-12-19|2026-12-19]] — 再次上榜，1.3k stars
 - [[2026-12-18|2026-12-18]] — 首次收錄，1.3k stars
