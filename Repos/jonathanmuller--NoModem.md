@@ -7,10 +7,10 @@ language: C
 license: AGPL-3.0
 description: "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner."
 homepage: ""
-stars: 2899
-stars_per_day: 2899
-forks: 273
-open_issues: 7
+stars: 6006
+stars_per_day: 3003
+forks: 707
+open_issues: 28
 created: 2026-12-17
 pushed_at: 2026-12-17
 first_seen: 2026-12-19
@@ -30,10 +30,10 @@ use_case: ""
 priority: high
 ring: assess
 discovered_via: "GitHub Trending"
-appearances: 1
-next_review: "2026-12-22"
+appearances: 2
+next_review: "2026-12-23"
 contributor_count: 1
-engagement: "low"
+engagement: "medium"
 issue_close_rate: 30
 repo_size_kb: 863
 readme_length: 8937
@@ -42,7 +42,7 @@ last_release_days: -1
 release_cadence: "never"
 verdict: ""
 ring_history: "assess@2026-12-19"
-star_history: "2026-12-19:2899"
+star_history: "2026-12-19:2899,2026-12-20:6006"
 tags:
   - github
   - "category/other"
@@ -623,4 +623,5 @@ _按時間記錄，每次接觸時追加一段（最新在上）_
 
 ## 出現記錄
 
+- [[2026-12-20|2026-12-20]] — 再次上榜，6.0k stars
 - [[2026-12-19|2026-12-19]] — 首次收錄，2.9k stars

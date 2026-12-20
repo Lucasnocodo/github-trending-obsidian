@@ -7,12 +7,12 @@ language: JavaScript
 license: MIT
 description: "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper."
 homepage: "https://saadkamal.github.io/opensky/"
-stars: 5796
-stars_per_day: 1449
-forks: 813
-open_issues: 241
+stars: 6275
+stars_per_day: 1255
+forks: 899
+open_issues: 283
 created: 2026-12-14
-pushed_at: 2026-12-18
+pushed_at: 2026-12-20
 first_seen: 2026-12-17
 week: "2026-W51"
 month: "2026-12"
@@ -30,8 +30,8 @@ use_case: ""
 priority: high
 ring: assess
 discovered_via: "GitHub Trending"
-appearances: 3
-next_review: "2026-12-22"
+appearances: 4
+next_review: "2026-12-23"
 contributor_count: 5
 engagement: "medium"
 issue_close_rate: 9
@@ -42,7 +42,7 @@ last_release_days: 1
 release_cadence: "weekly"
 verdict: ""
 ring_history: "assess@2026-12-17"
-star_history: "2026-12-17:3551,2026-12-18:5038,2026-12-19:5796"
+star_history: "2026-12-17:3551,2026-12-18:5038,2026-12-19:5796,2026-12-20:6275"
 tags:
   - github
   - "category/other"
@@ -560,6 +560,7 @@ _按時間記錄，每次接觸時追加一段（最新在上）_
 
 ## 出現記錄
 
+- [[2026-12-20|2026-12-20]] — 再次上榜，6.3k stars
 - [[2026-12-19|2026-12-19]] — 再次上榜，5.8k stars
 - [[2026-12-18|2026-12-18]] — 再次上榜，5.0k stars
 - [[2026-12-17|2026-12-17]] — 首次收錄，3.6k stars

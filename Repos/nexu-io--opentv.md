@@ -7,12 +7,12 @@ language: TypeScript
 license: Apache-2.0
 description: "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local & 1/10-cost models. 🌍 Ship 1M-view & $100K dramas on ReelShort, DramaBox, ShortMax, PineDrama, 红果 & TikTok."
 homepage: ""
-stars: 1507
-stars_per_day: 377
-forks: 313
-open_issues: 36
+stars: 1650
+stars_per_day: 330
+forks: 346
+open_issues: 32
 created: 2026-12-14
-pushed_at: 2026-12-19
+pushed_at: 2026-12-20
 first_seen: 2026-12-19
 week: "2026-W51"
 month: "2026-12"
@@ -30,8 +30,8 @@ use_case: ""
 priority: high
 ring: assess
 discovered_via: "GitHub Trending"
-appearances: 1
-next_review: "2026-12-22"
+appearances: 2
+next_review: "2026-12-23"
 contributor_count: 5
 engagement: "medium"
 issue_close_rate: 0
@@ -42,7 +42,7 @@ last_release_days: 1
 release_cadence: "weekly"
 verdict: ""
 ring_history: "assess@2026-12-19"
-star_history: "2026-12-19:1507"
+star_history: "2026-12-19:1507,2026-12-20:1650"
 tags:
   - github
   - "category/other"
@@ -633,4 +633,5 @@ _按時間記錄，每次接觸時追加一段（最新在上）_
 
 ## 出現記錄
 
+- [[2026-12-20|2026-12-20]] — 再次上榜，1.6k stars
 - [[2026-12-19|2026-12-19]] — 首次收錄，1.5k stars

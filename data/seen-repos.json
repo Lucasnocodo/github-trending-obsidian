@@ -6063,10 +6063,10 @@
   },
   "walidboulanouar/freefall": {
     "first_seen": "2026-12-15",
-    "last_seen": "2026-12-19",
-    "times_seen": 5,
+    "last_seen": "2026-12-20",
+    "times_seen": 6,
     "stars_first": 5264,
-    "stars_last": 31310
+    "stars_last": 34314
   },
   "anomalyco/blood": {
     "first_seen": "2026-12-16",
@@ -6091,10 +6091,10 @@
   },
   "saadkamal/opensky": {
     "first_seen": "2026-12-17",
-    "last_seen": "2026-12-19",
-    "times_seen": 3,
+    "last_seen": "2026-12-20",
+    "times_seen": 4,
     "stars_first": 3551,
-    "stars_last": 5796
+    "stars_last": 6275
   },
   "lostfnm/hotd0g": {
     "first_seen": "2026-12-17",
@@ -6112,24 +6112,24 @@
   },
   "lymvista/DeskDive": {
     "first_seen": "2026-12-18",
-    "last_seen": "2026-12-19",
-    "times_seen": 2,
+    "last_seen": "2026-12-20",
+    "times_seen": 3,
     "stars_first": 2452,
-    "stars_last": 3498
+    "stars_last": 4103
   },
   "azakhary/humanoit": {
     "first_seen": "2026-12-18",
-    "last_seen": "2026-12-19",
-    "times_seen": 2,
+    "last_seen": "2026-12-20",
+    "times_seen": 3,
     "stars_first": 1760,
-    "stars_last": 2589
+    "stars_last": 4409
   },
   "SirilLM/siri-llm": {
     "first_seen": "2026-12-18",
-    "last_seen": "2026-12-19",
-    "times_seen": 2,
+    "last_seen": "2026-12-20",
+    "times_seen": 3,
     "stars_first": 1732,
-    "stars_last": 2100
+    "stars_last": 2297
   },
   "huami1314/Facet": {
     "first_seen": "2026-12-18",
@@ -6140,23 +6140,37 @@
   },
   "anthropics/rattle": {
     "first_seen": "2026-12-19",
-    "last_seen": "2026-12-19",
-    "times_seen": 1,
+    "last_seen": "2026-12-20",
+    "times_seen": 2,
     "stars_first": 11797,
-    "stars_last": 11797
+    "stars_last": 21930
   },
   "jonathanmuller/NoModem": {
     "first_seen": "2026-12-19",
-    "last_seen": "2026-12-19",
-    "times_seen": 1,
+    "last_seen": "2026-12-20",
+    "times_seen": 2,
     "stars_first": 2899,
-    "stars_last": 2899
+    "stars_last": 6006
   },
   "nexu-io/opentv": {
     "first_seen": "2026-12-19",
-    "last_seen": "2026-12-19",
-    "times_seen": 1,
+    "last_seen": "2026-12-20",
+    "times_seen": 2,
     "stars_first": 1507,
-    "stars_last": 1507
+    "stars_last": 1650
+  },
+  "the-shop/mitnc": {
+    "first_seen": "2026-12-20",
+    "last_seen": "2026-12-20",
+    "times_seen": 1,
+    "stars_first": 3654,
+    "stars_last": 3654
+  },
+  "Bndrwe/bob": {
+    "first_seen": "2026-12-20",
+    "last_seen": "2026-12-20",
+    "times_seen": 1,
+    "stars_first": 1532,
+    "stars_last": 1532
   }
 }
