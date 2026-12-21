@@ -7,10 +7,10 @@ language: Rust
 license: Apache-2.0
 description: ""
 homepage: ""
-stars: 21930
-stars_per_day: 10965
-forks: 1567
-open_issues: 280
+stars: 26918
+stars_per_day: 8973
+forks: 2079
+open_issues: 481
 created: 2026-12-17
 pushed_at: 2026-12-17
 first_seen: 2026-12-19
@@ -30,8 +30,8 @@ use_case: ""
 priority: high
 ring: assess
 discovered_via: "GitHub Trending"
-appearances: 2
-next_review: "2026-12-23"
+appearances: 3
+next_review: "2026-12-24"
 contributor_count: 1
 engagement: "low"
 issue_close_rate: 0
@@ -42,7 +42,7 @@ last_release_days: -1
 release_cadence: "never"
 verdict: ""
 ring_history: "assess@2026-12-19"
-star_history: "2026-12-19:11797,2026-12-20:21930"
+star_history: "2026-12-19:11797,2026-12-20:21930,2026-12-21:26918"
 tags:
   - github
   - "category/other"
@@ -554,5 +554,6 @@ _按時間記錄，每次接觸時追加一段（最新在上）_
 
 ## 出現記錄
 
+- [[2026-12-21|2026-12-21]] — 再次上榜，26.9k stars
 - [[2026-12-20|2026-12-20]] — 再次上榜，21.9k stars
 - [[2026-12-19|2026-12-19]] — 首次收錄，11.8k stars
