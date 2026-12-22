@@ -7,10 +7,10 @@ language: JavaScript
 license: MIT
 description: "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型"
 homepage: "https://github.com/SirilLM/siri-llm"
-stars: 2422
-stars_per_day: 606
-forks: 290
-open_issues: 23
+stars: 2554
+stars_per_day: 511
+forks: 302
+open_issues: 26
 created: 2026-12-16
 pushed_at: 2026-12-20
 first_seen: 2026-12-18
@@ -30,8 +30,8 @@ use_case: ""
 priority: high
 ring: assess
 discovered_via: "GitHub Trending"
-appearances: 4
-next_review: "2026-12-24"
+appearances: 5
+next_review: "2026-12-25"
 contributor_count: 5
 engagement: "medium"
 issue_close_rate: 15
@@ -42,7 +42,7 @@ last_release_days: -1
 release_cadence: "never"
 verdict: ""
 ring_history: "assess@2026-12-18"
-star_history: "2026-12-18:1732,2026-12-19:2100,2026-12-20:2297,2026-12-21:2422"
+star_history: "2026-12-18:1732,2026-12-19:2100,2026-12-20:2297,2026-12-21:2422,2026-12-22:2554"
 tags:
   - github
   - "category/other"
@@ -557,6 +557,7 @@ _按時間記錄，每次接觸時追加一段（最新在上）_
 
 ## 出現記錄
 
+- [[2026-12-22|2026-12-22]] — 再次上榜，2.6k stars
 - [[2026-12-21|2026-12-21]] — 再次上榜，2.4k stars
 - [[2026-12-20|2026-12-20]] — 再次上榜，2.3k stars
 - [[2026-12-19|2026-12-19]] — 再次上榜，2.1k stars

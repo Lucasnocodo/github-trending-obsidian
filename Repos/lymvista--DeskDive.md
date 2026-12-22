@@ -7,12 +7,12 @@ language: Rust
 license: Apache-2.0
 description: "Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP."
 homepage: "https://lymvista.github.io/DeskDive/"
-stars: 4634
-stars_per_day: 927
-forks: 505
-open_issues: 80
+stars: 5053
+stars_per_day: 842
+forks: 562
+open_issues: 50
 created: 2026-12-15
-pushed_at: 2026-12-21
+pushed_at: 2026-12-22
 first_seen: 2026-12-18
 week: "2026-W51"
 month: "2026-12"
@@ -30,8 +30,8 @@ use_case: ""
 priority: high
 ring: assess
 discovered_via: "GitHub Trending"
-appearances: 4
-next_review: "2026-12-24"
+appearances: 5
+next_review: "2026-12-25"
 contributor_count: 5
 engagement: "medium"
 issue_close_rate: 14
@@ -42,7 +42,7 @@ last_release_days: 1
 release_cadence: "weekly"
 verdict: ""
 ring_history: "assess@2026-12-18"
-star_history: "2026-12-18:2452,2026-12-19:3498,2026-12-20:4103,2026-12-21:4634"
+star_history: "2026-12-18:2452,2026-12-19:3498,2026-12-20:4103,2026-12-21:4634,2026-12-22:5053"
 tags:
   - github
   - "category/other"
@@ -639,6 +639,7 @@ _按時間記錄，每次接觸時追加一段（最新在上）_
 
 ## 出現記錄
 
+- [[2026-12-22|2026-12-22]] — 再次上榜，5.1k stars
 - [[2026-12-21|2026-12-21]] — 再次上榜，4.6k stars
 - [[2026-12-20|2026-12-20]] — 再次上榜，4.1k stars
 - [[2026-12-19|2026-12-19]] — 再次上榜，3.5k stars

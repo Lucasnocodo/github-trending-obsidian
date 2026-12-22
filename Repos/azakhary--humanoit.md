@@ -7,10 +7,10 @@ language: JavaScript
 license: MIT
 description: "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation."
 homepage: "https://humanoit.dev"
-stars: 5654
-stars_per_day: 1131
-forks: 847
-open_issues: 25
+stars: 6417
+stars_per_day: 1070
+forks: 935
+open_issues: 27
 created: 2026-12-15
 pushed_at: 2026-12-21
 first_seen: 2026-12-18
@@ -30,8 +30,8 @@ use_case: ""
 priority: high
 ring: assess
 discovered_via: "GitHub Trending"
-appearances: 4
-next_review: "2026-12-24"
+appearances: 5
+next_review: "2026-12-25"
 contributor_count: 5
 engagement: "medium"
 issue_close_rate: 0
@@ -42,7 +42,7 @@ last_release_days: -1
 release_cadence: "never"
 verdict: ""
 ring_history: "assess@2026-12-18"
-star_history: "2026-12-18:1760,2026-12-19:2589,2026-12-20:4409,2026-12-21:5654"
+star_history: "2026-12-18:1760,2026-12-19:2589,2026-12-20:4409,2026-12-21:5654,2026-12-22:6417"
 tags:
   - github
   - "category/other"
@@ -554,6 +554,7 @@ _按時間記錄，每次接觸時追加一段（最新在上）_
 
 ## 出現記錄
 
+- [[2026-12-22|2026-12-22]] — 再次上榜，6.4k stars
 - [[2026-12-21|2026-12-21]] — 再次上榜，5.7k stars
 - [[2026-12-20|2026-12-20]] — 再次上榜，4.4k stars
 - [[2026-12-19|2026-12-19]] — 再次上榜，2.6k stars

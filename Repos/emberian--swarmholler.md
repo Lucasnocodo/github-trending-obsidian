@@ -7,10 +7,10 @@ language: Python
 license: N/A
 description: "Search Anna’s Archive and other book and paper catalogs offline. Retrieve individual files via BitTorrent or find open-access PDFs by DOI."
 homepage: ""
-stars: 2107
-stars_per_day: 527
-forks: 229
-open_issues: 3
+stars: 2327
+stars_per_day: 465
+forks: 257
+open_issues: 5
 created: 2026-12-16
 pushed_at: 2026-12-17
 first_seen: 2026-12-21
@@ -30,8 +30,8 @@ use_case: ""
 priority: high
 ring: assess
 discovered_via: "GitHub Trending"
-appearances: 1
-next_review: "2026-12-24"
+appearances: 2
+next_review: "2026-12-25"
 contributor_count: 1
 engagement: "medium"
 issue_close_rate: 0
@@ -42,7 +42,7 @@ last_release_days: -1
 release_cadence: "never"
 verdict: ""
 ring_history: "assess@2026-12-21"
-star_history: "2026-12-21:2107"
+star_history: "2026-12-21:2107,2026-12-22:2327"
 tags:
   - github
   - "category/other"
@@ -509,4 +509,5 @@ _按時間記錄，每次接觸時追加一段（最新在上）_
 
 ## 出現記錄
 
+- [[2026-12-22|2026-12-22]] — 再次上榜，2.3k stars
 - [[2026-12-21|2026-12-21]] — 首次收錄，2.1k stars

@@ -6063,10 +6063,10 @@
   },
   "walidboulanouar/freefall": {
     "first_seen": "2026-12-15",
-    "last_seen": "2026-12-21",
-    "times_seen": 7,
+    "last_seen": "2026-12-22",
+    "times_seen": 8,
     "stars_first": 5264,
-    "stars_last": 36848
+    "stars_last": 39021
   },
   "anomalyco/blood": {
     "first_seen": "2026-12-16",
@@ -6112,24 +6112,24 @@
   },
   "lymvista/DeskDive": {
     "first_seen": "2026-12-18",
-    "last_seen": "2026-12-21",
-    "times_seen": 4,
+    "last_seen": "2026-12-22",
+    "times_seen": 5,
     "stars_first": 2452,
-    "stars_last": 4634
+    "stars_last": 5053
   },
   "azakhary/humanoit": {
     "first_seen": "2026-12-18",
-    "last_seen": "2026-12-21",
-    "times_seen": 4,
+    "last_seen": "2026-12-22",
+    "times_seen": 5,
     "stars_first": 1760,
-    "stars_last": 5654
+    "stars_last": 6417
   },
   "SirilLM/siri-llm": {
     "first_seen": "2026-12-18",
-    "last_seen": "2026-12-21",
-    "times_seen": 4,
+    "last_seen": "2026-12-22",
+    "times_seen": 5,
     "stars_first": 1732,
-    "stars_last": 2422
+    "stars_last": 2554
   },
   "huami1314/Facet": {
     "first_seen": "2026-12-18",
@@ -6140,17 +6140,17 @@
   },
   "anthropics/rattle": {
     "first_seen": "2026-12-19",
-    "last_seen": "2026-12-21",
-    "times_seen": 3,
+    "last_seen": "2026-12-22",
+    "times_seen": 4,
     "stars_first": 11797,
-    "stars_last": 26918
+    "stars_last": 30370
   },
   "jonathanmuller/NoModem": {
     "first_seen": "2026-12-19",
-    "last_seen": "2026-12-21",
-    "times_seen": 3,
+    "last_seen": "2026-12-22",
+    "times_seen": 4,
     "stars_first": 2899,
-    "stars_last": 8112
+    "stars_last": 9919
   },
   "nexu-io/opentv": {
     "first_seen": "2026-12-19",
@@ -6161,23 +6161,30 @@
   },
   "the-shop/mitnc": {
     "first_seen": "2026-12-20",
-    "last_seen": "2026-12-21",
-    "times_seen": 2,
+    "last_seen": "2026-12-22",
+    "times_seen": 3,
     "stars_first": 3654,
-    "stars_last": 15355
+    "stars_last": 20419
   },
   "Bndrwe/bob": {
     "first_seen": "2026-12-20",
-    "last_seen": "2026-12-21",
-    "times_seen": 2,
+    "last_seen": "2026-12-22",
+    "times_seen": 3,
     "stars_first": 1532,
-    "stars_last": 2531
+    "stars_last": 2898
   },
   "emberian/swarmholler": {
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-21",
-    "times_seen": 1,
+    "last_seen": "2026-12-22",
+    "times_seen": 2,
     "stars_first": 2107,
-    "stars_last": 2107
+    "stars_last": 2327
+  },
+  "GuangYiDing/OPPO-Pad-Mini-macOS-Release": {
+    "first_seen": "2026-12-22",
+    "last_seen": "2026-12-22",
+    "times_seen": 1,
+    "stars_first": 3028,
+    "stars_last": 3028
   }
 }

@@ -7,10 +7,10 @@ language: Python
 license: MIT
 description: "3D modeling, lighting and path tracing for AI agents. One 1.08 MB file, no dependencies."
 homepage: "https://github.com/bndrwe/bob/releases/latest"
-stars: 2531
-stars_per_day: 1266
-forks: 219
-open_issues: 44
+stars: 2898
+stars_per_day: 966
+forks: 256
+open_issues: 62
 created: 2026-12-18
 pushed_at: 2026-12-21
 first_seen: 2026-12-20
@@ -30,8 +30,8 @@ use_case: ""
 priority: high
 ring: assess
 discovered_via: "GitHub Trending"
-appearances: 2
-next_review: "2026-12-24"
+appearances: 3
+next_review: "2026-12-25"
 contributor_count: 5
 engagement: "low"
 issue_close_rate: 85
@@ -42,7 +42,7 @@ last_release_days: 0
 release_cadence: "weekly"
 verdict: ""
 ring_history: "assess@2026-12-20"
-star_history: "2026-12-20:1532,2026-12-21:2531"
+star_history: "2026-12-20:1532,2026-12-21:2531,2026-12-22:2898"
 tags:
   - github
   - "category/other"
@@ -652,5 +652,6 @@ _按時間記錄，每次接觸時追加一段（最新在上）_
 
 ## 出現記錄
 
+- [[2026-12-22|2026-12-22]] — 再次上榜，2.9k stars
 - [[2026-12-21|2026-12-21]] — 再次上榜，2.5k stars
 - [[2026-12-20|2026-12-20]] — 首次收錄，1.5k stars
