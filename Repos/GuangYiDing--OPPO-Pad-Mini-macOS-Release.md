@@ -7,12 +7,12 @@ language: C++
 license: NOASSERTION
 description: "Native macOS 27.3 on OPPO Pad Mini (OPD2515, 8.8-inch 2.5K 144Hz OLED) with iPadOS-grade touch UX, boot images & dual-boot guides"
 homepage: ""
-stars: 3028
-stars_per_day: 606
-forks: 466
-open_issues: 10
+stars: 3404
+stars_per_day: 567
+forks: 509
+open_issues: 23
 created: 2026-12-16
-pushed_at: 2026-12-22
+pushed_at: 2026-12-23
 first_seen: 2026-12-22
 week: "2026-W52"
 month: "2026-12"
@@ -30,8 +30,8 @@ use_case: ""
 priority: high
 ring: assess
 discovered_via: "GitHub Trending"
-appearances: 1
-next_review: "2026-12-25"
+appearances: 2
+next_review: "2026-12-26"
 contributor_count: 5
 engagement: "medium"
 issue_close_rate: 64
@@ -42,7 +42,7 @@ last_release_days: 0
 release_cadence: "weekly"
 verdict: ""
 ring_history: "assess@2026-12-22"
-star_history: "2026-12-22:3028"
+star_history: "2026-12-22:3028,2026-12-23:3404"
 tags:
   - github
   - "category/other"
@@ -646,4 +646,5 @@ _按時間記錄，每次接觸時追加一段（最新在上）_
 
 ## 出現記錄
 
+- [[2026-12-23|2026-12-23]] — 再次上榜，3.4k stars
 - [[2026-12-22|2026-12-22]] — 首次收錄，3.0k stars

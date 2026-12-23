@@ -6126,10 +6126,10 @@
   },
   "SirilLM/siri-llm": {
     "first_seen": "2026-12-18",
-    "last_seen": "2026-12-22",
-    "times_seen": 5,
+    "last_seen": "2026-12-23",
+    "times_seen": 6,
     "stars_first": 1732,
-    "stars_last": 2554
+    "stars_last": 2646
   },
   "huami1314/Facet": {
     "first_seen": "2026-12-18",
@@ -6140,17 +6140,17 @@
   },
   "anthropics/rattle": {
     "first_seen": "2026-12-19",
-    "last_seen": "2026-12-22",
-    "times_seen": 4,
+    "last_seen": "2026-12-23",
+    "times_seen": 5,
     "stars_first": 11797,
-    "stars_last": 30370
+    "stars_last": 31789
   },
   "jonathanmuller/NoModem": {
     "first_seen": "2026-12-19",
-    "last_seen": "2026-12-22",
-    "times_seen": 4,
+    "last_seen": "2026-12-23",
+    "times_seen": 5,
     "stars_first": 2899,
-    "stars_last": 9919
+    "stars_last": 10716
   },
   "nexu-io/opentv": {
     "first_seen": "2026-12-19",
@@ -6161,30 +6161,51 @@
   },
   "the-shop/mitnc": {
     "first_seen": "2026-12-20",
-    "last_seen": "2026-12-22",
-    "times_seen": 3,
+    "last_seen": "2026-12-23",
+    "times_seen": 4,
     "stars_first": 3654,
-    "stars_last": 20419
+    "stars_last": 22505
   },
   "Bndrwe/bob": {
     "first_seen": "2026-12-20",
-    "last_seen": "2026-12-22",
-    "times_seen": 3,
+    "last_seen": "2026-12-23",
+    "times_seen": 4,
     "stars_first": 1532,
-    "stars_last": 2898
+    "stars_last": 3199
   },
   "emberian/swarmholler": {
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-22",
-    "times_seen": 2,
+    "last_seen": "2026-12-23",
+    "times_seen": 3,
     "stars_first": 2107,
-    "stars_last": 2327
+    "stars_last": 2469
   },
   "GuangYiDing/OPPO-Pad-Mini-macOS-Release": {
     "first_seen": "2026-12-22",
-    "last_seen": "2026-12-22",
-    "times_seen": 1,
+    "last_seen": "2026-12-23",
+    "times_seen": 2,
     "stars_first": 3028,
-    "stars_last": 3028
+    "stars_last": 3404
+  },
+  "21ar/open-ui": {
+    "first_seen": "2026-12-23",
+    "last_seen": "2026-12-23",
+    "times_seen": 1,
+    "stars_first": 2902,
+    "stars_last": 2902
+  },
+  "julianpatrick73/Anime-AI-Image-Video-Generator": {
+    "first_seen": "2026-12-23",
+    "last_seen": "2026-12-23",
+    "times_seen": 1,
+    "stars_first": 2238,
+    "stars_last": 2238
+  },
+  "khanhduytran0/3uFPSync": {
+    "first_seen": "2026-12-23",
+    "last_seen": "2026-12-23",
+    "times_seen": 1,
+    "stars_first": 2061,
+    "stars_last": 2061
   }
 }

@@ -7,10 +7,10 @@ language: N/A
 license: NOASSERTION
 description: "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC"
 homepage: ""
-stars: 20419
-stars_per_day: 10210
-forks: 542
-open_issues: 165
+stars: 22505
+stars_per_day: 7502
+forks: 622
+open_issues: 183
 created: 2026-12-19
 pushed_at: 2026-12-19
 first_seen: 2026-12-20
@@ -30,8 +30,8 @@ use_case: ""
 priority: high
 ring: assess
 discovered_via: "GitHub Trending"
-appearances: 3
-next_review: "2026-12-25"
+appearances: 4
+next_review: "2026-12-26"
 contributor_count: 0
 engagement: "low"
 issue_close_rate: 0
@@ -42,7 +42,7 @@ last_release_days: -1
 release_cadence: "never"
 verdict: ""
 ring_history: "assess@2026-12-20"
-star_history: "2026-12-20:3654,2026-12-21:15355,2026-12-22:20419"
+star_history: "2026-12-20:3654,2026-12-21:15355,2026-12-22:20419,2026-12-23:22505"
 tags:
   - github
   - "category/other"
@@ -533,6 +533,7 @@ _按時間記錄，每次接觸時追加一段（最新在上）_
 
 ## 出現記錄
 
+- [[2026-12-23|2026-12-23]] — 再次上榜，22.5k stars
 - [[2026-12-22|2026-12-22]] — 再次上榜，20.4k stars
 - [[2026-12-21|2026-12-21]] — 再次上榜，15.4k stars
 - [[2026-12-20|2026-12-20]] — 首次收錄，3.7k stars
