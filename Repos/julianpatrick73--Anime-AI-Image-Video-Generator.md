@@ -7,9 +7,9 @@ language: Python
 license: MIT
 description: "Anime AI image & video generator: create anime characters, chat with them and get anime-style pictures right in the browser. Not a streaming site. 18+. Try it: https://dchai.in/g/github.com/ss"
 homepage: "https://dchai.in/g/github.com/ss"
-stars: 2238
-stars_per_day: 448
-forks: 5
+stars: 1930
+stars_per_day: 322
+forks: 6
 open_issues: 0
 created: 2026-12-17
 pushed_at: 2026-12-17
@@ -30,8 +30,8 @@ use_case: ""
 priority: high
 ring: assess
 discovered_via: "GitHub Trending"
-appearances: 1
-next_review: "2026-12-26"
+appearances: 2
+next_review: "2026-12-27"
 contributor_count: 1
 engagement: "low"
 issue_close_rate: -1
@@ -42,7 +42,7 @@ last_release_days: -1
 release_cadence: "never"
 verdict: ""
 ring_history: "assess@2026-12-23"
-star_history: "2026-12-23:2238"
+star_history: "2026-12-23:2238,2026-12-24:1930"
 tags:
   - github
   - "category/other"
@@ -448,4 +448,5 @@ _按時間記錄，每次接觸時追加一段（最新在上）_
 
 ## 出現記錄
 
+- [[2026-12-24|2026-12-24]] — 再次上榜，1.9k stars
 - [[2026-12-23|2026-12-23]] — 首次收錄，2.2k stars
