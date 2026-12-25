@@ -6161,17 +6161,17 @@
   },
   "the-shop/mitnc": {
     "first_seen": "2026-12-20",
-    "last_seen": "2026-12-24",
-    "times_seen": 5,
+    "last_seen": "2026-12-25",
+    "times_seen": 6,
     "stars_first": 3654,
-    "stars_last": 23678
+    "stars_last": 24334
   },
   "Bndrwe/bob": {
     "first_seen": "2026-12-20",
-    "last_seen": "2026-12-24",
-    "times_seen": 5,
+    "last_seen": "2026-12-25",
+    "times_seen": 6,
     "stars_first": 1532,
-    "stars_last": 3596
+    "stars_last": 3928
   },
   "emberian/swarmholler": {
     "first_seen": "2026-12-21",
@@ -6189,10 +6189,10 @@
   },
   "21ar/open-ui": {
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-24",
-    "times_seen": 2,
+    "last_seen": "2026-12-25",
+    "times_seen": 3,
     "stars_first": 2902,
-    "stars_last": 3792
+    "stars_last": 4353
   },
   "julianpatrick73/Anime-AI-Image-Video-Generator": {
     "first_seen": "2026-12-23",
@@ -6203,24 +6203,24 @@
   },
   "khanhduytran0/3uFPSync": {
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-24",
-    "times_seen": 2,
+    "last_seen": "2026-12-25",
+    "times_seen": 3,
     "stars_first": 2061,
-    "stars_last": 2109
+    "stars_last": 2167
   },
   "PycKamil/skyfall": {
     "first_seen": "2026-12-24",
-    "last_seen": "2026-12-24",
-    "times_seen": 1,
+    "last_seen": "2026-12-25",
+    "times_seen": 2,
     "stars_first": 2200,
-    "stars_last": 2200
+    "stars_last": 2761
   },
   "Sudhendra/pretrain-index": {
     "first_seen": "2026-12-24",
-    "last_seen": "2026-12-24",
-    "times_seen": 1,
+    "last_seen": "2026-12-25",
+    "times_seen": 2,
     "stars_first": 1781,
-    "stars_last": 1781
+    "stars_last": 1800
   },
   "51bodila/101-percent-of-astra-6.3": {
     "first_seen": "2026-12-24",
@@ -6228,5 +6228,33 @@
     "times_seen": 1,
     "stars_first": 1564,
     "stars_last": 1564
+  },
+  "yetone/alma": {
+    "first_seen": "2026-12-25",
+    "last_seen": "2026-12-25",
+    "times_seen": 1,
+    "stars_first": 2738,
+    "stars_last": 2738
+  },
+  "Taichu-AI/ZDTaichu5.1-4B": {
+    "first_seen": "2026-12-25",
+    "last_seen": "2026-12-25",
+    "times_seen": 1,
+    "stars_first": 2527,
+    "stars_last": 2527
+  },
+  "cvhris144/uncensored-ai-photo-video-generators": {
+    "first_seen": "2026-12-25",
+    "last_seen": "2026-12-25",
+    "times_seen": 1,
+    "stars_first": 2204,
+    "stars_last": 2204
+  },
+  "vunokfertoas/codex-jailbreak": {
+    "first_seen": "2026-12-25",
+    "last_seen": "2026-12-25",
+    "times_seen": 1,
+    "stars_first": 1561,
+    "stars_last": 1561
   }
 }
