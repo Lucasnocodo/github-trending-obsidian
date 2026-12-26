@@ -7,10 +7,10 @@ language: TypeScript
 license: NOASSERTION
 description: "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP"
 homepage: "https://pretrainindex.org"
-stars: 1800
-stars_per_day: 360
+stars: 1810
+stars_per_day: 302
 forks: 472
-open_issues: 2
+open_issues: 3
 created: 2026-12-19
 pushed_at: 2026-12-24
 first_seen: 2026-12-24
@@ -30,8 +30,8 @@ use_case: ""
 priority: high
 ring: assess
 discovered_via: "GitHub Trending"
-appearances: 2
-next_review: "2026-12-28"
+appearances: 3
+next_review: "2026-12-29"
 contributor_count: 5
 engagement: "medium"
 issue_close_rate: 25
@@ -42,7 +42,7 @@ last_release_days: 1
 release_cadence: "weekly"
 verdict: ""
 ring_history: "assess@2026-12-24"
-star_history: "2026-12-24:1781,2026-12-25:1800"
+star_history: "2026-12-24:1781,2026-12-25:1800,2026-12-26:1810"
 tags:
   - github
   - "category/other"
@@ -540,5 +540,6 @@ _按時間記錄，每次接觸時追加一段（最新在上）_
 
 ## 出現記錄
 
+- [[2026-12-26|2026-12-26]] — 再次上榜，1.8k stars
 - [[2026-12-25|2026-12-25]] — 再次上榜，1.8k stars
 - [[2026-12-24|2026-12-24]] — 首次收錄，1.8k stars

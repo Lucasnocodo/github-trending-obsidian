@@ -7,9 +7,9 @@ language: N/A
 license: N/A
 description: "Completely uncensored AI image & video generator for adults (18+) with natural voice and text. Choose the best generator here: https://aicompaniondesk.com"
 homepage: ""
-stars: 2204
-stars_per_day: 2204
-forks: 4
+stars: 2653
+stars_per_day: 2653
+forks: 8
 open_issues: 0
 created: 2026-12-24
 pushed_at: 2026-12-24
@@ -30,8 +30,8 @@ use_case: ""
 priority: high
 ring: assess
 discovered_via: "GitHub Trending"
-appearances: 1
-next_review: "2026-12-28"
+appearances: 2
+next_review: "2026-12-29"
 contributor_count: 1
 engagement: "low"
 issue_close_rate: -1
@@ -42,7 +42,7 @@ last_release_days: -1
 release_cadence: "never"
 verdict: ""
 ring_history: "assess@2026-12-25"
-star_history: "2026-12-25:2204"
+star_history: "2026-12-25:2204,2026-12-26:2653"
 tags:
   - github
   - "category/other"
@@ -448,4 +448,5 @@ _按時間記錄，每次接觸時追加一段（最新在上）_
 
 ## 出現記錄
 
+- [[2026-12-26|2026-12-26]] — 再次上榜，2.7k stars
 - [[2026-12-25|2026-12-25]] — 首次收錄，2.2k stars

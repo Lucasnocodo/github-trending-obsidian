@@ -7,12 +7,12 @@ language: Go
 license: MIT
 description: "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android"
 homepage: "https://alma.now"
-stars: 2738
-stars_per_day: 2738
-forks: 462
-open_issues: 58
+stars: 5405
+stars_per_day: 5405
+forks: 874
+open_issues: 256
 created: 2026-12-24
-pushed_at: 2026-12-25
+pushed_at: 2026-12-26
 first_seen: 2026-12-25
 week: "2026-W52"
 month: "2026-12"
@@ -30,8 +30,8 @@ use_case: ""
 priority: high
 ring: assess
 discovered_via: "GitHub Trending"
-appearances: 1
-next_review: "2026-12-28"
+appearances: 2
+next_review: "2026-12-29"
 contributor_count: 2
 engagement: "medium"
 issue_close_rate: 2
@@ -42,7 +42,7 @@ last_release_days: -1
 release_cadence: "never"
 verdict: ""
 ring_history: "assess@2026-12-25"
-star_history: "2026-12-25:2738"
+star_history: "2026-12-25:2738,2026-12-26:5405"
 tags:
   - github
   - "category/other"
@@ -519,4 +519,5 @@ _按時間記錄，每次接觸時追加一段（最新在上）_
 
 ## 出現記錄
 
+- [[2026-12-26|2026-12-26]] — 再次上榜，5.4k stars
 - [[2026-12-25|2026-12-25]] — 首次收錄，2.7k stars

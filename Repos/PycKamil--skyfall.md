@@ -7,12 +7,12 @@ language: Swift
 license: MIT
 description: "A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud."
 homepage: "https://skyfallmac.github.io/"
-stars: 2761
-stars_per_day: 552
-forks: 186
-open_issues: 48
+stars: 2969
+stars_per_day: 495
+forks: 214
+open_issues: 54
 created: 2026-12-19
-pushed_at: 2026-12-25
+pushed_at: 2026-12-26
 first_seen: 2026-12-24
 week: "2026-W52"
 month: "2026-12"
@@ -30,8 +30,8 @@ use_case: ""
 priority: high
 ring: assess
 discovered_via: "GitHub Trending"
-appearances: 2
-next_review: "2026-12-28"
+appearances: 3
+next_review: "2026-12-29"
 contributor_count: 5
 engagement: "low"
 issue_close_rate: 17
@@ -42,7 +42,7 @@ last_release_days: 0
 release_cadence: "weekly"
 verdict: ""
 ring_history: "assess@2026-12-24"
-star_history: "2026-12-24:2200,2026-12-25:2761"
+star_history: "2026-12-24:2200,2026-12-25:2761,2026-12-26:2969"
 tags:
   - github
   - "category/other"
@@ -654,5 +654,6 @@ _按時間記錄，每次接觸時追加一段（最新在上）_
 
 ## 出現記錄
 
+- [[2026-12-26|2026-12-26]] — 再次上榜，3.0k stars
 - [[2026-12-25|2026-12-25]] — 再次上榜，2.8k stars
 - [[2026-12-24|2026-12-24]] — 首次收錄，2.2k stars

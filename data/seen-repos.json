@@ -6161,10 +6161,10 @@
   },
   "the-shop/mitnc": {
     "first_seen": "2026-12-20",
-    "last_seen": "2026-12-25",
-    "times_seen": 6,
+    "last_seen": "2026-12-26",
+    "times_seen": 7,
     "stars_first": 3654,
-    "stars_last": 24334
+    "stars_last": 24843
   },
   "Bndrwe/bob": {
     "first_seen": "2026-12-20",
@@ -6189,10 +6189,10 @@
   },
   "21ar/open-ui": {
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-25",
-    "times_seen": 3,
+    "last_seen": "2026-12-26",
+    "times_seen": 4,
     "stars_first": 2902,
-    "stars_last": 4353
+    "stars_last": 4744
   },
   "julianpatrick73/Anime-AI-Image-Video-Generator": {
     "first_seen": "2026-12-23",
@@ -6203,24 +6203,24 @@
   },
   "khanhduytran0/3uFPSync": {
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-25",
-    "times_seen": 3,
+    "last_seen": "2026-12-26",
+    "times_seen": 4,
     "stars_first": 2061,
-    "stars_last": 2167
+    "stars_last": 2188
   },
   "PycKamil/skyfall": {
     "first_seen": "2026-12-24",
-    "last_seen": "2026-12-25",
-    "times_seen": 2,
+    "last_seen": "2026-12-26",
+    "times_seen": 3,
     "stars_first": 2200,
-    "stars_last": 2761
+    "stars_last": 2969
   },
   "Sudhendra/pretrain-index": {
     "first_seen": "2026-12-24",
-    "last_seen": "2026-12-25",
-    "times_seen": 2,
+    "last_seen": "2026-12-26",
+    "times_seen": 3,
     "stars_first": 1781,
-    "stars_last": 1800
+    "stars_last": 1810
   },
   "51bodila/101-percent-of-astra-6.3": {
     "first_seen": "2026-12-24",
@@ -6231,10 +6231,10 @@
   },
   "yetone/alma": {
     "first_seen": "2026-12-25",
-    "last_seen": "2026-12-25",
-    "times_seen": 1,
+    "last_seen": "2026-12-26",
+    "times_seen": 2,
     "stars_first": 2738,
-    "stars_last": 2738
+    "stars_last": 5405
   },
   "Taichu-AI/ZDTaichu5.1-4B": {
     "first_seen": "2026-12-25",
@@ -6245,16 +6245,30 @@
   },
   "cvhris144/uncensored-ai-photo-video-generators": {
     "first_seen": "2026-12-25",
-    "last_seen": "2026-12-25",
-    "times_seen": 1,
+    "last_seen": "2026-12-26",
+    "times_seen": 2,
     "stars_first": 2204,
-    "stars_last": 2204
+    "stars_last": 2653
   },
   "vunokfertoas/codex-jailbreak": {
     "first_seen": "2026-12-25",
-    "last_seen": "2026-12-25",
-    "times_seen": 1,
+    "last_seen": "2026-12-26",
+    "times_seen": 2,
     "stars_first": 1561,
-    "stars_last": 1561
+    "stars_last": 1584
+  },
+  "fursonek/smooth": {
+    "first_seen": "2026-12-26",
+    "last_seen": "2026-12-26",
+    "times_seen": 1,
+    "stars_first": 3591,
+    "stars_last": 3591
+  },
+  "RitOnchain/opentick": {
+    "first_seen": "2026-12-26",
+    "last_seen": "2026-12-26",
+    "times_seen": 1,
+    "stars_first": 1658,
+    "stars_last": 1658
   }
 }
