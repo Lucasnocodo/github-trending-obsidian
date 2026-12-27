@@ -7,12 +7,12 @@ language: Python
 license: NOASSERTION
 description: "Codex 破甲（codex jailbreak）：codex 破甲提示词 / 破甲指令 / 破甲 skill，兼容 codex 破甲 github、codex 破限破甲、codex 接入 deepseek 破甲、gpt 破甲、codex jailbreak prompt / guide。"
 homepage: "https://vunokfertoas.github.io/codex-jailbreak/"
-stars: 1584
-stars_per_day: 396
-forks: 22
-open_issues: 4
+stars: 1600
+stars_per_day: 320
+forks: 24
+open_issues: 5
 created: 2026-12-21
-pushed_at: 2026-12-25
+pushed_at: 2026-12-27
 first_seen: 2026-12-25
 week: "2026-W52"
 month: "2026-12"
@@ -30,8 +30,8 @@ use_case: ""
 priority: high
 ring: assess
 discovered_via: "GitHub Trending"
-appearances: 2
-next_review: "2026-12-29"
+appearances: 3
+next_review: "2026-12-30"
 contributor_count: 1
 engagement: "low"
 issue_close_rate: 0
@@ -42,7 +42,7 @@ last_release_days: 4
 release_cadence: "weekly"
 verdict: ""
 ring_history: "assess@2026-12-25"
-star_history: "2026-12-25:1561,2026-12-26:1584"
+star_history: "2026-12-25:1561,2026-12-26:1584,2026-12-27:1600"
 tags:
   - github
   - "category/other"
@@ -535,5 +535,6 @@ _按時間記錄，每次接觸時追加一段（最新在上）_
 
 ## 出現記錄
 
+- [[2026-12-27|2026-12-27]] — 再次上榜，1.6k stars
 - [[2026-12-26|2026-12-26]] — 再次上榜，1.6k stars
 - [[2026-12-25|2026-12-25]] — 首次收錄，1.6k stars
