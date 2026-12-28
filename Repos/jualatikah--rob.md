@@ -7,10 +7,10 @@ language: CSS
 license: NOASSERTION
 description: ""
 homepage: ""
-stars: 1630
-stars_per_day: 543
-forks: 1
-open_issues: 5
+stars: 2668
+stars_per_day: 667
+forks: 4
+open_issues: 6
 created: 2026-12-23
 pushed_at: 2026-12-23
 first_seen: 2026-12-27
@@ -30,8 +30,8 @@ use_case: ""
 priority: high
 ring: assess
 discovered_via: "GitHub Trending"
-appearances: 1
-next_review: "2026-12-30"
+appearances: 2
+next_review: "2026-12-31"
 contributor_count: 1
 engagement: "low"
 issue_close_rate: 0
@@ -42,7 +42,7 @@ last_release_days: -1
 release_cadence: "never"
 verdict: ""
 ring_history: "assess@2026-12-27"
-star_history: "2026-12-27:1630"
+star_history: "2026-12-27:1630,2026-12-28:2668"
 tags:
   - github
   - "category/other"
@@ -458,4 +458,5 @@ _按時間記錄，每次接觸時追加一段（最新在上）_
 
 ## 出現記錄
 
+- [[2026-12-28|2026-12-28]] — 再次上榜，2.7k stars
 - [[2026-12-27|2026-12-27]] — 首次收錄，1.6k stars

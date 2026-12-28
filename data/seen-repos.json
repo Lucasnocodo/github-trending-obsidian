@@ -6189,10 +6189,10 @@
   },
   "21ar/open-ui": {
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
-    "times_seen": 5,
+    "last_seen": "2026-12-28",
+    "times_seen": 6,
     "stars_first": 2902,
-    "stars_last": 5053
+    "stars_last": 5660
   },
   "julianpatrick73/Anime-AI-Image-Video-Generator": {
     "first_seen": "2026-12-23",
@@ -6231,10 +6231,10 @@
   },
   "yetone/alma": {
     "first_seen": "2026-12-25",
-    "last_seen": "2026-12-27",
-    "times_seen": 3,
+    "last_seen": "2026-12-28",
+    "times_seen": 4,
     "stars_first": 2738,
-    "stars_last": 6321
+    "stars_last": 7326
   },
   "Taichu-AI/ZDTaichu5.1-4B": {
     "first_seen": "2026-12-25",
@@ -6252,17 +6252,17 @@
   },
   "vunokfertoas/codex-jailbreak": {
     "first_seen": "2026-12-25",
-    "last_seen": "2026-12-27",
-    "times_seen": 3,
+    "last_seen": "2026-12-28",
+    "times_seen": 4,
     "stars_first": 1561,
-    "stars_last": 1600
+    "stars_last": 1907
   },
   "fursonek/smooth": {
     "first_seen": "2026-12-26",
-    "last_seen": "2026-12-27",
-    "times_seen": 2,
+    "last_seen": "2026-12-28",
+    "times_seen": 3,
     "stars_first": 3591,
-    "stars_last": 6829
+    "stars_last": 9482
   },
   "RitOnchain/opentick": {
     "first_seen": "2026-12-26",
@@ -6273,38 +6273,38 @@
   },
   "anomalyco/bloodshot": {
     "first_seen": "2026-12-27",
-    "last_seen": "2026-12-27",
-    "times_seen": 1,
+    "last_seen": "2026-12-28",
+    "times_seen": 2,
     "stars_first": 3341,
-    "stars_last": 3341
+    "stars_last": 4893
   },
   "context-dot-dev/blood-browser": {
     "first_seen": "2026-12-27",
-    "last_seen": "2026-12-27",
-    "times_seen": 1,
+    "last_seen": "2026-12-28",
+    "times_seen": 2,
     "stars_first": 2387,
-    "stars_last": 2387
+    "stars_last": 3587
   },
   "arezoumarita2-spec/ai-image-video-generators-no-filter": {
     "first_seen": "2026-12-27",
-    "last_seen": "2026-12-27",
-    "times_seen": 1,
+    "last_seen": "2026-12-28",
+    "times_seen": 2,
     "stars_first": 2328,
-    "stars_last": 2328
+    "stars_last": 3122
   },
   "User-fpj/-NSFW-AI-Image-Video-Generator": {
     "first_seen": "2026-12-27",
-    "last_seen": "2026-12-27",
-    "times_seen": 1,
+    "last_seen": "2026-12-28",
+    "times_seen": 2,
     "stars_first": 1659,
-    "stars_last": 1659
+    "stars_last": 2615
   },
   "jualatikah/rob": {
     "first_seen": "2026-12-27",
-    "last_seen": "2026-12-27",
-    "times_seen": 1,
+    "last_seen": "2026-12-28",
+    "times_seen": 2,
     "stars_first": 1630,
-    "stars_last": 1630
+    "stars_last": 2668
   },
   "pingdotgg/t3os": {
     "first_seen": "2026-12-27",
@@ -6312,5 +6312,12 @@
     "times_seen": 1,
     "stars_first": 1432,
     "stars_last": 1432
+  },
+  "rysana-os/ftlc": {
+    "first_seen": "2026-12-28",
+    "last_seen": "2026-12-28",
+    "times_seen": 1,
+    "stars_first": 1739,
+    "stars_last": 1739
   }
 }

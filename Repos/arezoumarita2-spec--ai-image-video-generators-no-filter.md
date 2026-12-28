@@ -7,9 +7,9 @@ language: N/A
 license: N/A
 description: "Compare AI image and video generators by quality, consistency and cost per result. Explore the tools and read full reviews at https://aicompanionexplorer.com"
 homepage: "https://aicompanionexplorer.com/"
-stars: 2328
-stars_per_day: 1164
-forks: 4
+stars: 3122
+stars_per_day: 1041
+forks: 5
 open_issues: 0
 created: 2026-12-24
 pushed_at: 2026-12-24
@@ -30,8 +30,8 @@ use_case: ""
 priority: high
 ring: assess
 discovered_via: "GitHub Trending"
-appearances: 1
-next_review: "2026-12-30"
+appearances: 2
+next_review: "2026-12-31"
 contributor_count: 1
 engagement: "low"
 issue_close_rate: -1
@@ -42,7 +42,7 @@ last_release_days: -1
 release_cadence: "never"
 verdict: ""
 ring_history: "assess@2026-12-27"
-star_history: "2026-12-27:2328"
+star_history: "2026-12-27:2328,2026-12-28:3122"
 tags:
   - github
   - "category/other"
@@ -476,4 +476,5 @@ _按時間記錄，每次接觸時追加一段（最新在上）_
 
 ## 出現記錄
 
+- [[2026-12-28|2026-12-28]] — 再次上榜，3.1k stars
 - [[2026-12-27|2026-12-27]] — 首次收錄，2.3k stars

@@ -7,9 +7,9 @@ language: Python
 license: N/A
 description: "A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers."
 homepage: "https://openui.lol/"
-stars: 5053
-stars_per_day: 842
-forks: 508
+stars: 5660
+stars_per_day: 809
+forks: 572
 open_issues: 4
 created: 2026-12-21
 pushed_at: 2026-12-24
@@ -30,8 +30,8 @@ use_case: ""
 priority: high
 ring: assess
 discovered_via: "GitHub Trending"
-appearances: 5
-next_review: "2026-12-30"
+appearances: 6
+next_review: "2026-12-31"
 contributor_count: 3
 engagement: "medium"
 issue_close_rate: 0
@@ -42,7 +42,7 @@ last_release_days: -1
 release_cadence: "never"
 verdict: ""
 ring_history: "assess@2026-12-23"
-star_history: "2026-12-23:2902,2026-12-24:3792,2026-12-25:4353,2026-12-26:4744,2026-12-27:5053"
+star_history: "2026-12-23:2902,2026-12-24:3792,2026-12-25:4353,2026-12-26:4744,2026-12-27:5053,2026-12-28:5660"
 tags:
   - github
   - "category/other"
@@ -535,6 +535,7 @@ _按時間記錄，每次接觸時追加一段（最新在上）_
 
 ## 出現記錄
 
+- [[2026-12-28|2026-12-28]] — 再次上榜，5.7k stars
 - [[2026-12-27|2026-12-27]] — 再次上榜，5.1k stars
 - [[2026-12-26|2026-12-26]] — 再次上榜，4.7k stars
 - [[2026-12-25|2026-12-25]] — 再次上榜，4.4k stars
