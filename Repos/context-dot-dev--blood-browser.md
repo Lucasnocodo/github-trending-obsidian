@@ -7,12 +7,12 @@ language: JavaScript
 license: MIT
 description: "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file"
 homepage: "https://bloodbrowser.context.dev"
-stars: 3587
-stars_per_day: 1794
-forks: 249
-open_issues: 175
+stars: 4475
+stars_per_day: 1492
+forks: 317
+open_issues: 312
 created: 2026-12-25
-pushed_at: 2026-12-28
+pushed_at: 2026-12-29
 first_seen: 2026-12-27
 week: "2026-W53"
 month: "2026-12"
@@ -30,8 +30,8 @@ use_case: ""
 priority: high
 ring: assess
 discovered_via: "GitHub Trending"
-appearances: 2
-next_review: "2026-12-31"
+appearances: 3
+next_review: "2027-01-01"
 contributor_count: 5
 engagement: "low"
 issue_close_rate: 46
@@ -42,7 +42,7 @@ last_release_days: 0
 release_cadence: "weekly"
 verdict: ""
 ring_history: "assess@2026-12-27"
-star_history: "2026-12-27:2387,2026-12-28:3587"
+star_history: "2026-12-27:2387,2026-12-28:3587,2026-12-29:4475"
 tags:
   - github
   - "category/other"
@@ -707,5 +707,6 @@ _按時間記錄，每次接觸時追加一段（最新在上）_
 
 ## 出現記錄
 
+- [[2026-12-29|2026-12-29]] — 再次上榜，4.5k stars
 - [[2026-12-28|2026-12-28]] — 再次上榜，3.6k stars
 - [[2026-12-27|2026-12-27]] — 首次收錄，2.4k stars

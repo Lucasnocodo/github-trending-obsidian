@@ -7,12 +7,12 @@ language: Rust
 license: GPL-3.0
 description: "A bar, home panel, Start and window switcher for Windows 11, written in Rust"
 homepage: ""
-stars: 9482
-stars_per_day: 3161
-forks: 990
-open_issues: 1093
+stars: 11140
+stars_per_day: 2785
+forks: 1212
+open_issues: 441
 created: 2026-12-24
-pushed_at: 2026-12-26
+pushed_at: 2026-12-29
 first_seen: 2026-12-26
 week: "2026-W52"
 month: "2026-12"
@@ -30,8 +30,8 @@ use_case: ""
 priority: high
 ring: assess
 discovered_via: "GitHub Trending"
-appearances: 3
-next_review: "2026-12-31"
+appearances: 4
+next_review: "2027-01-01"
 contributor_count: 5
 engagement: "medium"
 issue_close_rate: 9
@@ -42,7 +42,7 @@ last_release_days: 1
 release_cadence: "weekly"
 verdict: ""
 ring_history: "assess@2026-12-26"
-star_history: "2026-12-26:3591,2026-12-27:6829,2026-12-28:9482"
+star_history: "2026-12-26:3591,2026-12-27:6829,2026-12-28:9482,2026-12-29:11140"
 tags:
   - github
   - "category/other"
@@ -620,6 +620,7 @@ _按時間記錄，每次接觸時追加一段（最新在上）_
 
 ## 出現記錄
 
+- [[2026-12-29|2026-12-29]] — 再次上榜，11.1k stars
 - [[2026-12-28|2026-12-28]] — 再次上榜，9.5k stars
 - [[2026-12-27|2026-12-27]] — 再次上榜，6.8k stars
 - [[2026-12-26|2026-12-26]] — 首次收錄，3.6k stars

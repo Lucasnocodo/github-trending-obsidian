@@ -7,8 +7,8 @@ language: N/A
 license: N/A
 description: " 2026 reviews and comparisons of AI companions, NSFW chat, and AI image and AI video generator platforms. Explore features, pricing, output quality, privacy controls, and limitations to find the right service. Full guides: https://aicompaniondesk.com/"
 homepage: ""
-stars: 2615
-stars_per_day: 2615
+stars: 2997
+stars_per_day: 1499
 forks: 4
 open_issues: 1
 created: 2026-12-26
@@ -30,8 +30,8 @@ use_case: ""
 priority: high
 ring: assess
 discovered_via: "GitHub Trending"
-appearances: 2
-next_review: "2026-12-31"
+appearances: 3
+next_review: "2027-01-01"
 contributor_count: 1
 engagement: "low"
 issue_close_rate: 0
@@ -42,7 +42,7 @@ last_release_days: -1
 release_cadence: "never"
 verdict: ""
 ring_history: "assess@2026-12-27"
-star_history: "2026-12-27:1659,2026-12-28:2615"
+star_history: "2026-12-27:1659,2026-12-28:2615,2026-12-29:2997"
 tags:
   - github
   - "category/other"
@@ -452,5 +452,6 @@ _按時間記錄，每次接觸時追加一段（最新在上）_
 
 ## 出現記錄
 
+- [[2026-12-29|2026-12-29]] — 再次上榜，3.0k stars
 - [[2026-12-28|2026-12-28]] — 再次上榜，2.6k stars
 - [[2026-12-27|2026-12-27]] — 首次收錄，1.7k stars
