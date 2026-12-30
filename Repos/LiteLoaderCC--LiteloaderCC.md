@@ -7,12 +7,12 @@ language: JavaScript
 license: NOASSERTION
 description: "轻量简洁的Claude Code桌面端插件框架，内置反检测插件。Fuck Claude! (╬▔皿▔)╯"
 homepage: "https://liteloadercc.github.io/LiteloaderCC/"
-stars: 2735
-stars_per_day: 456
-forks: 289
-open_issues: 13
+stars: 3217
+stars_per_day: 460
+forks: 315
+open_issues: 8
 created: 2026-12-23
-pushed_at: 2026-12-29
+pushed_at: 2026-12-30
 first_seen: 2026-12-29
 week: "2026-W53"
 month: "2026-12"
@@ -30,10 +30,10 @@ use_case: ""
 priority: high
 ring: assess
 discovered_via: "GitHub Trending"
-appearances: 1
-next_review: "2027-01-01"
+appearances: 2
+next_review: "2027-01-02"
 contributor_count: 1
-engagement: "medium"
+engagement: "low"
 issue_close_rate: 32
 repo_size_kb: 71735
 readme_length: 4999
@@ -42,7 +42,7 @@ last_release_days: 1
 release_cadence: "weekly"
 verdict: ""
 ring_history: "assess@2026-12-29"
-star_history: "2026-12-29:2735"
+star_history: "2026-12-29:2735,2026-12-30:3217"
 tags:
   - github
   - "category/other"
@@ -626,4 +626,5 @@ _按時間記錄，每次接觸時追加一段（最新在上）_
 
 ## 出現記錄
 
+- [[2026-12-30|2026-12-30]] — 再次上榜，3.2k stars
 - [[2026-12-29|2026-12-29]] — 首次收錄，2.7k stars

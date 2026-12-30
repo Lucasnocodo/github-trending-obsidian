@@ -7,9 +7,9 @@ language: JavaScript
 license: CC-BY-4.0
 description: "Explore nine mini apps for life in Canada, with English and Russian guides to transit, weather and local services."
 homepage: "https://canaone.ca/demo/"
-stars: 1959
-stars_per_day: 490
-forks: 4
+stars: 1954
+stars_per_day: 391
+forks: 6
 open_issues: 0
 created: 2026-12-24
 pushed_at: 2026-12-29
@@ -30,8 +30,8 @@ use_case: ""
 priority: high
 ring: assess
 discovered_via: "GitHub Trending"
-appearances: 1
-next_review: "2027-01-01"
+appearances: 2
+next_review: "2027-01-02"
 contributor_count: 1
 engagement: "low"
 issue_close_rate: -1
@@ -42,7 +42,7 @@ last_release_days: 0
 release_cadence: "weekly"
 verdict: ""
 ring_history: "assess@2026-12-29"
-star_history: "2026-12-29:1959"
+star_history: "2026-12-29:1959,2026-12-30:1954"
 tags:
   - github
   - "category/other"
@@ -598,4 +598,5 @@ _按時間記錄，每次接觸時追加一段（最新在上）_
 
 ## 出現記錄
 
+- [[2026-12-30|2026-12-30]] — 再次上榜，2.0k stars
 - [[2026-12-29|2026-12-29]] — 首次收錄，2.0k stars
