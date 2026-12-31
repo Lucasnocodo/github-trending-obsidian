@@ -6231,10 +6231,10 @@
   },
   "yetone/alma": {
     "first_seen": "2026-12-25",
-    "last_seen": "2026-12-30",
-    "times_seen": 6,
+    "last_seen": "2026-12-31",
+    "times_seen": 7,
     "stars_first": 2738,
-    "stars_last": 8148
+    "stars_last": 8362
   },
   "Taichu-AI/ZDTaichu5.1-4B": {
     "first_seen": "2026-12-25",
@@ -6259,10 +6259,10 @@
   },
   "fursonek/smooth": {
     "first_seen": "2026-12-26",
-    "last_seen": "2026-12-30",
-    "times_seen": 5,
+    "last_seen": "2026-12-31",
+    "times_seen": 6,
     "stars_first": 3591,
-    "stars_last": 12450
+    "stars_last": 13584
   },
   "RitOnchain/opentick": {
     "first_seen": "2026-12-26",
@@ -6273,17 +6273,17 @@
   },
   "anomalyco/bloodshot": {
     "first_seen": "2026-12-27",
-    "last_seen": "2026-12-30",
-    "times_seen": 4,
+    "last_seen": "2026-12-31",
+    "times_seen": 5,
     "stars_first": 3341,
-    "stars_last": 7118
+    "stars_last": 7935
   },
   "context-dot-dev/blood-browser": {
     "first_seen": "2026-12-27",
-    "last_seen": "2026-12-30",
-    "times_seen": 4,
+    "last_seen": "2026-12-31",
+    "times_seen": 5,
     "stars_first": 2387,
-    "stars_last": 5116
+    "stars_last": 5655
   },
   "arezoumarita2-spec/ai-image-video-generators-no-filter": {
     "first_seen": "2026-12-27",
@@ -6315,10 +6315,10 @@
   },
   "rysana-os/ftlc": {
     "first_seen": "2026-12-28",
-    "last_seen": "2026-12-30",
-    "times_seen": 3,
+    "last_seen": "2026-12-31",
+    "times_seen": 4,
     "stars_first": 1739,
-    "stars_last": 2086
+    "stars_last": 2192
   },
   "LiteLoaderCC/LiteloaderCC": {
     "first_seen": "2026-12-29",
@@ -6336,10 +6336,10 @@
   },
   "everettjf/PocketNT": {
     "first_seen": "2026-12-29",
-    "last_seen": "2026-12-30",
-    "times_seen": 2,
+    "last_seen": "2026-12-31",
+    "times_seen": 3,
     "stars_first": 1873,
-    "stars_last": 2703
+    "stars_last": 3634
   },
   "brocketdesign/cat-cursor": {
     "first_seen": "2026-12-29",
@@ -6350,10 +6350,10 @@
   },
   "zhinea/tinydroid": {
     "first_seen": "2026-12-30",
-    "last_seen": "2026-12-30",
-    "times_seen": 1,
+    "last_seen": "2026-12-31",
+    "times_seen": 2,
     "stars_first": 2794,
-    "stars_last": 2794
+    "stars_last": 3952
   },
   "andrew-babo/gflow4ai": {
     "first_seen": "2026-12-30",
@@ -6361,5 +6361,26 @@
     "times_seen": 1,
     "stars_first": 2094,
     "stars_last": 2094
+  },
+  "NarYuki/Droidmony": {
+    "first_seen": "2026-12-31",
+    "last_seen": "2026-12-31",
+    "times_seen": 1,
+    "stars_first": 2912,
+    "stars_last": 2912
+  },
+  "DeadInternetStudios/wet-pixels": {
+    "first_seen": "2026-12-31",
+    "last_seen": "2026-12-31",
+    "times_seen": 1,
+    "stars_first": 2797,
+    "stars_last": 2797
+  },
+  "constantterm/gln": {
+    "first_seen": "2026-12-31",
+    "last_seen": "2026-12-31",
+    "times_seen": 1,
+    "stars_first": 2650,
+    "stars_last": 2650
   }
 }
