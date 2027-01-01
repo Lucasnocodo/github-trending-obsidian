@@ -7,12 +7,12 @@ language: C++
 license: GPL-3.0
 description: "Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows' own translator. A user-mode NT kernel."
 homepage: "https://pocketnt.com"
-stars: 3634
-stars_per_day: 727
-forks: 233
-open_issues: 150
+stars: 4636
+stars_per_day: 773
+forks: 343
+open_issues: 228
 created: 2026-12-26
-pushed_at: 2026-12-31
+pushed_at: 2027-01-01
 first_seen: 2026-12-29
 week: "2026-W53"
 month: "2026-12"
@@ -30,8 +30,8 @@ use_case: ""
 priority: high
 ring: assess
 discovered_via: "GitHub Trending"
-appearances: 3
-next_review: "2027-01-03"
+appearances: 4
+next_review: "2027-01-04"
 contributor_count: 5
 engagement: "low"
 issue_close_rate: 47
@@ -42,7 +42,7 @@ last_release_days: 0
 release_cadence: "weekly"
 verdict: ""
 ring_history: "assess@2026-12-29"
-star_history: "2026-12-29:1873,2026-12-30:2703,2026-12-31:3634"
+star_history: "2026-12-29:1873,2026-12-30:2703,2026-12-31:3634,2027-01-01:4636"
 tags:
   - github
   - "category/other"
@@ -606,6 +606,7 @@ _按時間記錄，每次接觸時追加一段（最新在上）_
 
 ## 出現記錄
 
+- [[2027-01-01|2027-01-01]] — 再次上榜，4.6k stars
 - [[2026-12-31|2026-12-31]] — 再次上榜，3.6k stars
 - [[2026-12-30|2026-12-30]] — 再次上榜，2.7k stars
 - [[2026-12-29|2026-12-29]] — 首次收錄，1.9k stars

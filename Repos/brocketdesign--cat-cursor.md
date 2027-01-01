@@ -7,10 +7,10 @@ language: Swift
 license: N/A
 description: "Your Mac's pointer, replaced by an animated cat (or fox, or bunny). Make your own style."
 homepage: ""
-stars: 1556
-stars_per_day: 389
-forks: 281
-open_issues: 94
+stars: 1852
+stars_per_day: 265
+forks: 331
+open_issues: 111
 created: 2026-12-25
 pushed_at: 2026-12-26
 first_seen: 2026-12-29
@@ -30,8 +30,8 @@ use_case: ""
 priority: high
 ring: assess
 discovered_via: "GitHub Trending"
-appearances: 1
-next_review: "2027-01-01"
+appearances: 2
+next_review: "2027-01-04"
 contributor_count: 1
 engagement: "medium"
 issue_close_rate: 5
@@ -42,7 +42,7 @@ last_release_days: 3
 release_cadence: "weekly"
 verdict: ""
 ring_history: "assess@2026-12-29"
-star_history: "2026-12-29:1556"
+star_history: "2026-12-29:1556,2027-01-01:1852"
 tags:
   - github
   - "category/other"
@@ -560,4 +560,5 @@ _按時間記錄，每次接觸時追加一段（最新在上）_
 
 ## 出現記錄
 
+- [[2027-01-01|2027-01-01]] — 再次上榜，1.9k stars
 - [[2026-12-29|2026-12-29]] — 首次收錄，1.6k stars

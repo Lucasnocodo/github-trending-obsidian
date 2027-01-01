@@ -6273,17 +6273,17 @@
   },
   "anomalyco/bloodshot": {
     "first_seen": "2026-12-27",
-    "last_seen": "2026-12-31",
-    "times_seen": 5,
+    "last_seen": "2027-01-01",
+    "times_seen": 6,
     "stars_first": 3341,
-    "stars_last": 7935
+    "stars_last": 8602
   },
   "context-dot-dev/blood-browser": {
     "first_seen": "2026-12-27",
-    "last_seen": "2026-12-31",
-    "times_seen": 5,
+    "last_seen": "2027-01-01",
+    "times_seen": 6,
     "stars_first": 2387,
-    "stars_last": 5655
+    "stars_last": 6012
   },
   "arezoumarita2-spec/ai-image-video-generators-no-filter": {
     "first_seen": "2026-12-27",
@@ -6315,10 +6315,10 @@
   },
   "rysana-os/ftlc": {
     "first_seen": "2026-12-28",
-    "last_seen": "2026-12-31",
-    "times_seen": 4,
+    "last_seen": "2027-01-01",
+    "times_seen": 5,
     "stars_first": 1739,
-    "stars_last": 2192
+    "stars_last": 2279
   },
   "LiteLoaderCC/LiteloaderCC": {
     "first_seen": "2026-12-29",
@@ -6336,51 +6336,51 @@
   },
   "everettjf/PocketNT": {
     "first_seen": "2026-12-29",
-    "last_seen": "2026-12-31",
-    "times_seen": 3,
+    "last_seen": "2027-01-01",
+    "times_seen": 4,
     "stars_first": 1873,
-    "stars_last": 3634
+    "stars_last": 4636
   },
   "brocketdesign/cat-cursor": {
     "first_seen": "2026-12-29",
-    "last_seen": "2026-12-29",
-    "times_seen": 1,
+    "last_seen": "2027-01-01",
+    "times_seen": 2,
     "stars_first": 1556,
-    "stars_last": 1556
+    "stars_last": 1852
   },
   "zhinea/tinydroid": {
     "first_seen": "2026-12-30",
-    "last_seen": "2026-12-31",
-    "times_seen": 2,
+    "last_seen": "2027-01-01",
+    "times_seen": 3,
     "stars_first": 2794,
-    "stars_last": 3952
+    "stars_last": 4656
   },
   "andrew-babo/gflow4ai": {
     "first_seen": "2026-12-30",
-    "last_seen": "2026-12-30",
-    "times_seen": 1,
+    "last_seen": "2027-01-01",
+    "times_seen": 2,
     "stars_first": 2094,
-    "stars_last": 2094
+    "stars_last": 2164
   },
   "NarYuki/Droidmony": {
     "first_seen": "2026-12-31",
-    "last_seen": "2026-12-31",
-    "times_seen": 1,
+    "last_seen": "2027-01-01",
+    "times_seen": 2,
     "stars_first": 2912,
-    "stars_last": 2912
+    "stars_last": 3419
   },
   "DeadInternetStudios/wet-pixels": {
     "first_seen": "2026-12-31",
-    "last_seen": "2026-12-31",
-    "times_seen": 1,
+    "last_seen": "2027-01-01",
+    "times_seen": 2,
     "stars_first": 2797,
-    "stars_last": 2797
+    "stars_last": 4317
   },
   "constantterm/gln": {
     "first_seen": "2026-12-31",
-    "last_seen": "2026-12-31",
-    "times_seen": 1,
+    "last_seen": "2027-01-01",
+    "times_seen": 2,
     "stars_first": 2650,
-    "stars_last": 2650
+    "stars_last": 3043
   }
 }

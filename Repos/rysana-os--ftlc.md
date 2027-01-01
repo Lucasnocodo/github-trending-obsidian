@@ -7,12 +7,12 @@ language: C++
 license: NOASSERTION
 description: "FTLC is a C and C++ compiler"
 homepage: "https://rysana.com/ftlc"
-stars: 2192
-stars_per_day: 438
-forks: 146
-open_issues: 1358
+stars: 2279
+stars_per_day: 380
+forks: 159
+open_issues: 1390
 created: 2026-12-25
-pushed_at: 2026-12-30
+pushed_at: 2027-01-01
 first_seen: 2026-12-28
 week: "2026-W53"
 month: "2026-12"
@@ -30,8 +30,8 @@ use_case: ""
 priority: high
 ring: assess
 discovered_via: "GitHub Trending"
-appearances: 4
-next_review: "2027-01-03"
+appearances: 5
+next_review: "2027-01-04"
 contributor_count: 1
 engagement: "low"
 issue_close_rate: 18
@@ -42,7 +42,7 @@ last_release_days: 1
 release_cadence: "weekly"
 verdict: ""
 ring_history: "assess@2026-12-28"
-star_history: "2026-12-28:1739,2026-12-29:1964,2026-12-30:2086,2026-12-31:2192"
+star_history: "2026-12-28:1739,2026-12-29:1964,2026-12-30:2086,2026-12-31:2192,2027-01-01:2279"
 tags:
   - github
   - "category/other"
@@ -496,6 +496,7 @@ _按時間記錄，每次接觸時追加一段（最新在上）_
 
 ## 出現記錄
 
+- [[2027-01-01|2027-01-01]] — 再次上榜，2.3k stars
 - [[2026-12-31|2026-12-31]] — 再次上榜，2.2k stars
 - [[2026-12-30|2026-12-30]] — 再次上榜，2.1k stars
 - [[2026-12-29|2026-12-29]] — 再次上榜，2.0k stars

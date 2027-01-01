@@ -7,12 +7,12 @@ language: TypeScript
 license: MIT
 description: "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts."
 homepage: "https://gflow4ai.andrewbabo.com"
-stars: 2094
-stars_per_day: 2094
-forks: 53
-open_issues: 0
+stars: 2164
+stars_per_day: 1082
+forks: 68
+open_issues: 1
 created: 2026-12-29
-pushed_at: 2026-12-29
+pushed_at: 2027-01-01
 first_seen: 2026-12-30
 week: "2026-W53"
 month: "2026-12"
@@ -30,8 +30,8 @@ use_case: ""
 priority: high
 ring: assess
 discovered_via: "GitHub Trending"
-appearances: 1
-next_review: "2027-01-02"
+appearances: 2
+next_review: "2027-01-04"
 contributor_count: 1
 engagement: "low"
 issue_close_rate: 100
@@ -42,7 +42,7 @@ last_release_days: -1
 release_cadence: "never"
 verdict: ""
 ring_history: "assess@2026-12-30"
-star_history: "2026-12-30:2094"
+star_history: "2026-12-30:2094,2027-01-01:2164"
 tags:
   - github
   - "category/other"
@@ -573,4 +573,5 @@ _按時間記錄，每次接觸時追加一段（最新在上）_
 
 ## 出現記錄
 
+- [[2027-01-01|2027-01-01]] — 再次上榜，2.2k stars
 - [[2026-12-30|2026-12-30]] — 首次收錄，2.1k stars

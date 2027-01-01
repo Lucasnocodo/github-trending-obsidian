@@ -7,12 +7,12 @@ language: Kotlin
 license: AGPL-3.0
 description: "HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root"
 homepage: ""
-stars: 2912
-stars_per_day: 1456
-forks: 269
-open_issues: 90
+stars: 3419
+stars_per_day: 1140
+forks: 318
+open_issues: 118
 created: 2026-12-28
-pushed_at: 2026-12-31
+pushed_at: 2027-01-01
 first_seen: 2026-12-31
 week: "2026-W53"
 month: "2026-12"
@@ -30,8 +30,8 @@ use_case: ""
 priority: high
 ring: assess
 discovered_via: "GitHub Trending"
-appearances: 1
-next_review: "2027-01-03"
+appearances: 2
+next_review: "2027-01-04"
 contributor_count: 5
 engagement: "low"
 issue_close_rate: 45
@@ -42,7 +42,7 @@ last_release_days: 2
 release_cadence: "weekly"
 verdict: ""
 ring_history: "assess@2026-12-31"
-star_history: "2026-12-31:2912"
+star_history: "2026-12-31:2912,2027-01-01:3419"
 tags:
   - github
   - "category/other"
@@ -566,4 +566,5 @@ _按時間記錄，每次接觸時追加一段（最新在上）_
 
 ## 出現記錄
 
+- [[2027-01-01|2027-01-01]] — 再次上榜，3.4k stars
 - [[2026-12-31|2026-12-31]] — 首次收錄，2.9k stars

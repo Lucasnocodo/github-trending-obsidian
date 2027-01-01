@@ -7,12 +7,12 @@ language: C
 license: NOASSERTION
 description: "An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser."
 homepage: "https://tinydroid.biome.id"
-stars: 3952
-stars_per_day: 1317
-forks: 436
-open_issues: 85
+stars: 4656
+stars_per_day: 1164
+forks: 494
+open_issues: 108
 created: 2026-12-28
-pushed_at: 2026-12-31
+pushed_at: 2027-01-01
 first_seen: 2026-12-30
 week: "2026-W53"
 month: "2026-12"
@@ -30,8 +30,8 @@ use_case: ""
 priority: high
 ring: assess
 discovered_via: "GitHub Trending"
-appearances: 2
-next_review: "2027-01-03"
+appearances: 3
+next_review: "2027-01-04"
 contributor_count: 5
 engagement: "medium"
 issue_close_rate: 18
@@ -42,7 +42,7 @@ last_release_days: 1
 release_cadence: "weekly"
 verdict: ""
 ring_history: "assess@2026-12-30"
-star_history: "2026-12-30:2794,2026-12-31:3952"
+star_history: "2026-12-30:2794,2026-12-31:3952,2027-01-01:4656"
 tags:
   - github
   - "category/other"
@@ -592,5 +592,6 @@ _按時間記錄，每次接觸時追加一段（最新在上）_
 
 ## 出現記錄
 
+- [[2027-01-01|2027-01-01]] — 再次上榜，4.7k stars
 - [[2026-12-31|2026-12-31]] — 再次上榜，4.0k stars
 - [[2026-12-30|2026-12-30]] — 首次收錄，2.8k stars

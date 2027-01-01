@@ -7,12 +7,12 @@ language: Python
 license: MIT
 description: "Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot."
 homepage: ""
-stars: 2797
-stars_per_day: 2797
-forks: 207
+stars: 4317
+stars_per_day: 4317
+forks: 235
 open_issues: 2
 created: 2026-12-30
-pushed_at: 2026-12-30
+pushed_at: 2026-12-31
 first_seen: 2026-12-31
 week: "2026-W53"
 month: "2026-12"
@@ -30,8 +30,8 @@ use_case: ""
 priority: high
 ring: assess
 discovered_via: "GitHub Trending"
-appearances: 1
-next_review: "2027-01-03"
+appearances: 2
+next_review: "2027-01-04"
 contributor_count: 1
 engagement: "low"
 issue_close_rate: 0
@@ -42,7 +42,7 @@ last_release_days: 1
 release_cadence: "weekly"
 verdict: ""
 ring_history: "assess@2026-12-31"
-star_history: "2026-12-31:2797"
+star_history: "2026-12-31:2797,2027-01-01:4317"
 tags:
   - github
   - "category/other"
@@ -684,4 +684,5 @@ _按時間記錄，每次接觸時追加一段（最新在上）_
 
 ## 出現記錄
 
+- [[2027-01-01|2027-01-01]] — 再次上榜，4.3k stars
 - [[2026-12-31|2026-12-31]] — 首次收錄，2.8k stars
