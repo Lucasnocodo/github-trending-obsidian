@@ -6336,10 +6336,10 @@
   },
   "everettjf/PocketNT": {
     "first_seen": "2026-12-29",
-    "last_seen": "2027-01-01",
-    "times_seen": 4,
+    "last_seen": "2027-01-02",
+    "times_seen": 5,
     "stars_first": 1873,
-    "stars_last": 4636
+    "stars_last": 5492
   },
   "brocketdesign/cat-cursor": {
     "first_seen": "2026-12-29",
@@ -6350,37 +6350,65 @@
   },
   "zhinea/tinydroid": {
     "first_seen": "2026-12-30",
-    "last_seen": "2027-01-01",
-    "times_seen": 3,
+    "last_seen": "2027-01-02",
+    "times_seen": 4,
     "stars_first": 2794,
-    "stars_last": 4656
+    "stars_last": 5688
   },
   "andrew-babo/gflow4ai": {
     "first_seen": "2026-12-30",
-    "last_seen": "2027-01-01",
-    "times_seen": 2,
+    "last_seen": "2027-01-02",
+    "times_seen": 3,
     "stars_first": 2094,
-    "stars_last": 2164
+    "stars_last": 2180
   },
   "NarYuki/Droidmony": {
     "first_seen": "2026-12-31",
-    "last_seen": "2027-01-01",
-    "times_seen": 2,
+    "last_seen": "2027-01-02",
+    "times_seen": 3,
     "stars_first": 2912,
-    "stars_last": 3419
+    "stars_last": 3707
   },
   "DeadInternetStudios/wet-pixels": {
     "first_seen": "2026-12-31",
-    "last_seen": "2027-01-01",
-    "times_seen": 2,
+    "last_seen": "2027-01-02",
+    "times_seen": 3,
     "stars_first": 2797,
-    "stars_last": 4317
+    "stars_last": 5551
   },
   "constantterm/gln": {
     "first_seen": "2026-12-31",
-    "last_seen": "2027-01-01",
-    "times_seen": 2,
+    "last_seen": "2027-01-02",
+    "times_seen": 3,
     "stars_first": 2650,
-    "stars_last": 3043
+    "stars_last": 3164
+  },
+  "mino-minomushi/NatuPy": {
+    "first_seen": "2027-01-02",
+    "last_seen": "2027-01-02",
+    "times_seen": 1,
+    "stars_first": 2732,
+    "stars_last": 2732
+  },
+  "colombo-77/Trapman": {
+    "first_seen": "2027-01-02",
+    "last_seen": "2027-01-02",
+    "times_seen": 1,
+    "stars_first": 2687,
+    "stars_last": 2687
+  },
+  "anomalyco/bleed": {
+    "first_seen": "2027-01-02",
+    "last_seen": "2027-01-02",
+    "times_seen": 1,
+    "stars_first": 2267,
+    "stars_last": 2267
+  },
+  "WindySha/WinDroid": {
+    "first_seen": "2027-01-02",
+    "last_seen": "2027-01-02",
+    "times_seen": 1,
+    "stars_first": 1512,
+    "stars_last": 1512
   }
 }
